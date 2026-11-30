@@ -3,7 +3,13 @@ name: vakitler
 on:
   schedule:
     - cron: "0 1 1-3 * *"   # her ayın 1-3.ü, 04:00 TSİ; ay hatasız bittiyse tekrarlar atlanır
+    # Ocak: tüm ilçeler okunur (~85 dk). Diğer aylar: 20 ilçeyle hızlı kontrol (~2 dk), fark varsa tam okuma.
   workflow_dispatch:
+    inputs:
+      tam:
+        description: "Bütün ilçeleri oku (yaklaşık 85 dakika)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -24,7 +30,7 @@ jobs:
       - name: Testler
         run: pip install pytest && pytest -q
       - name: Diyanet vakitlerini üret
-        run: python -m pipeline.build_vakitler
+        run: python -m pipeline.build_vakitler ${{ inputs.tam && '--tam' || '' }}
       - name: Değişiklik varsa yayınla
         run: |
           git config user.name "github-actions[bot]"

@@ -20,6 +20,7 @@ ILCELER = ROOT / "data" / "diyanet_ilceler.json"
 UA = "RamazanDefteri-veri/1.0 (+https://cotyoragames.github.io)"
 BEKLEME_SN = 3
 ART_ARDA_HATA_SINIRI = 10  # güvenlik duvarına takıldıysak devam etmeyelim
+ORNEK_SAYISI = 20  # tam okuma olmayan aylarda kontrol edilen ilçe sayısı
 
 
 def build_file(ilce_id: int, rows: list[dict], now_iso: str) -> dict | None:
@@ -66,6 +67,26 @@ def kaydet_calisma(out_dir: Path, ay: str, basarisiz: int) -> None:
     (out_dir / "son_calisma.json").write_text(json.dumps({"ay": ay, "basarisiz": basarisiz}), encoding="utf-8")
 
 
+def tam_okuma_gerekli(out_dir: Path, ay: int, zorla: bool) -> bool:
+    """Diyanet sayfası bütün yılı içerir: tam okuma Ocak'ta (yeni yıl), elle istenince ya da hiç veri yokken."""
+    hic_veri_yok = not out_dir.exists() or not any(p.stem.isdigit() for p in out_dir.glob("*.json"))
+    return zorla or ay == 1 or hic_veri_yok
+
+
+def ornek_ilceler(ids: list[int], n: int) -> list[int]:
+    """Listeye eşit aralıklarla yayılmış, her ay aynı olan n ilçe."""
+    if len(ids) <= n:
+        return list(ids)
+    return [ids[i * (len(ids) - 1) // (n - 1)] for i in range(n)]
+
+
+def farkli_mi(out_dir: Path, ilce_id: int, rows: list[dict]) -> bool:
+    path = out_dir / f"{ilce_id}.json"
+    if not path.exists():
+        return True
+    return json.loads(path.read_text(encoding="utf-8")).get("gunler") != rows
+
+
 def fetch_page(ilce_id: int) -> str:
     req = urllib.request.Request(f"https://namazvakitleri.diyanet.gov.tr/tr-TR/{ilce_id}",
                                  headers={"User-Agent": UA})
@@ -89,6 +110,7 @@ def _rows_with_retry(ilce_id: int) -> list[dict]:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, help="geliştirme için ilk N ilçe")
+    ap.add_argument("--tam", action="store_true", help="ay ne olursa olsun bütün ilçeleri oku")
     args = ap.parse_args()
 
     ids = [x["ilceId"] for x in json.loads(ILCELER.read_text(encoding="utf-8"))]
@@ -100,6 +122,24 @@ def main() -> None:
     if not args.limit and ay_tamam(OUT_DIR, ay):
         print(f"{ay} zaten hatasız tamamlandı, atlanıyor.")
         return
+
+    if not args.limit and not tam_okuma_gerekli(OUT_DIR, now.month, args.tam):
+        # Hızlı kontrol: birkaç ilçe değişmemişse Diyanet bu yıl düzeltme yapmamış demektir.
+        ornek_hata = 0
+        for i, ilce_id in enumerate(ornek_ilceler(ids, ORNEK_SAYISI)):
+            if i:
+                time.sleep(BEKLEME_SN)
+            rows = _rows_with_retry(ilce_id)
+            if not rows:
+                ornek_hata += 1
+                continue
+            if farkli_mi(OUT_DIR, ilce_id, rows):
+                print(f"{ilce_id} değişmiş: tam okumaya geçiliyor.")
+                break
+        else:
+            kaydet_calisma(OUT_DIR, ay, ornek_hata)  # hata varsa ertesi gün yeniden denenir
+            print(f"Hızlı kontrol: değişiklik yok (okunamayan: {ornek_hata}).")
+            return
 
     degisen, basarisiz, art_arda, islenen = 0, [], 0, 0
     for i, ilce_id in enumerate(ids):
