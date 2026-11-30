@@ -1,0 +1,5216 @@
+[
+ {
+  "sehirId": 500,
+  "sehirAdi": "ADANA",
+  "ilceId": 9146,
+  "ilceAdi": "ADANA"
+ },
+ {
+  "sehirId": 500,
+  "sehirAdi": "ADANA",
+  "ilceId": 9147,
+  "ilceAdi": "ALADAĞ"
+ },
+ {
+  "sehirId": 500,
+  "sehirAdi": "ADANA",
+  "ilceId": 9148,
+  "ilceAdi": "CEYHAN"
+ },
+ {
+  "sehirId": 500,
+  "sehirAdi": "ADANA",
+  "ilceId": 9149,
+  "ilceAdi": "FEKE"
+ },
+ {
+  "sehirId": 500,
+  "sehirAdi": "ADANA",
+  "ilceId": 9150,
+  "ilceAdi": "İMAMOĞLU"
+ },
+ {
+  "sehirId": 500,
+  "sehirAdi": "ADANA",
+  "ilceId": 9151,
+  "ilceAdi": "KARAISALI"
+ },
+ {
+  "sehirId": 500,
+  "sehirAdi": "ADANA",
+  "ilceId": 9152,
+  "ilceAdi": "KARATAŞ"
+ },
+ {
+  "sehirId": 500,
+  "sehirAdi": "ADANA",
+  "ilceId": 9153,
+  "ilceAdi": "KOZAN"
+ },
+ {
+  "sehirId": 500,
+  "sehirAdi": "ADANA",
+  "ilceId": 9154,
+  "ilceAdi": "POZANTI"
+ },
+ {
+  "sehirId": 500,
+  "sehirAdi": "ADANA",
+  "ilceId": 9155,
+  "ilceAdi": "SAİMBEYLİ"
+ },
+ {
+  "sehirId": 500,
+  "sehirAdi": "ADANA",
+  "ilceId": 9156,
+  "ilceAdi": "TUFANBEYLİ"
+ },
+ {
+  "sehirId": 500,
+  "sehirAdi": "ADANA",
+  "ilceId": 9157,
+  "ilceAdi": "YUMURTALIK"
+ },
+ {
+  "sehirId": 501,
+  "sehirAdi": "ADIYAMAN",
+  "ilceId": 9158,
+  "ilceAdi": "ADIYAMAN"
+ },
+ {
+  "sehirId": 501,
+  "sehirAdi": "ADIYAMAN",
+  "ilceId": 9159,
+  "ilceAdi": "BESNİ"
+ },
+ {
+  "sehirId": 501,
+  "sehirAdi": "ADIYAMAN",
+  "ilceId": 9160,
+  "ilceAdi": "ÇELİKHAN"
+ },
+ {
+  "sehirId": 501,
+  "sehirAdi": "ADIYAMAN",
+  "ilceId": 9161,
+  "ilceAdi": "GERGER"
+ },
+ {
+  "sehirId": 501,
+  "sehirAdi": "ADIYAMAN",
+  "ilceId": 9162,
+  "ilceAdi": "GÖLBAŞI"
+ },
+ {
+  "sehirId": 501,
+  "sehirAdi": "ADIYAMAN",
+  "ilceId": 9163,
+  "ilceAdi": "KAHTA"
+ },
+ {
+  "sehirId": 501,
+  "sehirAdi": "ADIYAMAN",
+  "ilceId": 9164,
+  "ilceAdi": "SAMSAT"
+ },
+ {
+  "sehirId": 501,
+  "sehirAdi": "ADIYAMAN",
+  "ilceId": 9165,
+  "ilceAdi": "SİNCİK"
+ },
+ {
+  "sehirId": 501,
+  "sehirAdi": "ADIYAMAN",
+  "ilceId": 9166,
+  "ilceAdi": "TUT"
+ },
+ {
+  "sehirId": 502,
+  "sehirAdi": "AFYONKARAHİSAR",
+  "ilceId": 9167,
+  "ilceAdi": "AFYONKARAHİSAR"
+ },
+ {
+  "sehirId": 502,
+  "sehirAdi": "AFYONKARAHİSAR",
+  "ilceId": 9168,
+  "ilceAdi": "BAŞMAKÇI"
+ },
+ {
+  "sehirId": 502,
+  "sehirAdi": "AFYONKARAHİSAR",
+  "ilceId": 9169,
+  "ilceAdi": "BAYAT"
+ },
+ {
+  "sehirId": 502,
+  "sehirAdi": "AFYONKARAHİSAR",
+  "ilceId": 9170,
+  "ilceAdi": "BOLVADİN"
+ },
+ {
+  "sehirId": 502,
+  "sehirAdi": "AFYONKARAHİSAR",
+  "ilceId": 9171,
+  "ilceAdi": "ÇAY"
+ },
+ {
+  "sehirId": 502,
+  "sehirAdi": "AFYONKARAHİSAR",
+  "ilceId": 9172,
+  "ilceAdi": "ÇOBANLAR"
+ },
+ {
+  "sehirId": 502,
+  "sehirAdi": "AFYONKARAHİSAR",
+  "ilceId": 9173,
+  "ilceAdi": "DAZKIRI"
+ },
+ {
+  "sehirId": 502,
+  "sehirAdi": "AFYONKARAHİSAR",
+  "ilceId": 9174,
+  "ilceAdi": "DİNAR"
+ },
+ {
+  "sehirId": 502,
+  "sehirAdi": "AFYONKARAHİSAR",
+  "ilceId": 9175,
+  "ilceAdi": "EMİRDAĞ"
+ },
+ {
+  "sehirId": 502,
+  "sehirAdi": "AFYONKARAHİSAR",
+  "ilceId": 9176,
+  "ilceAdi": "EVCİLER"
+ },
+ {
+  "sehirId": 502,
+  "sehirAdi": "AFYONKARAHİSAR",
+  "ilceId": 9177,
+  "ilceAdi": "HOCALAR"
+ },
+ {
+  "sehirId": 502,
+  "sehirAdi": "AFYONKARAHİSAR",
+  "ilceId": 9178,
+  "ilceAdi": "İHSANİYE"
+ },
+ {
+  "sehirId": 502,
+  "sehirAdi": "AFYONKARAHİSAR",
+  "ilceId": 9179,
+  "ilceAdi": "İSCEHİSAR"
+ },
+ {
+  "sehirId": 502,
+  "sehirAdi": "AFYONKARAHİSAR",
+  "ilceId": 9180,
+  "ilceAdi": "KIZILÖREN"
+ },
+ {
+  "sehirId": 502,
+  "sehirAdi": "AFYONKARAHİSAR",
+  "ilceId": 9181,
+  "ilceAdi": "SANDIKLI"
+ },
+ {
+  "sehirId": 502,
+  "sehirAdi": "AFYONKARAHİSAR",
+  "ilceId": 9182,
+  "ilceAdi": "SİNANPAŞA"
+ },
+ {
+  "sehirId": 502,
+  "sehirAdi": "AFYONKARAHİSAR",
+  "ilceId": 9183,
+  "ilceAdi": "SUHUT"
+ },
+ {
+  "sehirId": 502,
+  "sehirAdi": "AFYONKARAHİSAR",
+  "ilceId": 9184,
+  "ilceAdi": "SULTANDAĞI"
+ },
+ {
+  "sehirId": 503,
+  "sehirAdi": "AĞRI",
+  "ilceId": 9185,
+  "ilceAdi": "AĞRI"
+ },
+ {
+  "sehirId": 503,
+  "sehirAdi": "AĞRI",
+  "ilceId": 9186,
+  "ilceAdi": "DİYADİN"
+ },
+ {
+  "sehirId": 503,
+  "sehirAdi": "AĞRI",
+  "ilceId": 9187,
+  "ilceAdi": "DOĞUBEYAZIT"
+ },
+ {
+  "sehirId": 503,
+  "sehirAdi": "AĞRI",
+  "ilceId": 9188,
+  "ilceAdi": "ELEŞKİRT"
+ },
+ {
+  "sehirId": 503,
+  "sehirAdi": "AĞRI",
+  "ilceId": 9189,
+  "ilceAdi": "PATNOS"
+ },
+ {
+  "sehirId": 503,
+  "sehirAdi": "AĞRI",
+  "ilceId": 9190,
+  "ilceAdi": "TAŞLIÇAY"
+ },
+ {
+  "sehirId": 503,
+  "sehirAdi": "AĞRI",
+  "ilceId": 9191,
+  "ilceAdi": "TUTAK"
+ },
+ {
+  "sehirId": 504,
+  "sehirAdi": "AKSARAY",
+  "ilceId": 9192,
+  "ilceAdi": "AĞAÇÖREN"
+ },
+ {
+  "sehirId": 504,
+  "sehirAdi": "AKSARAY",
+  "ilceId": 9193,
+  "ilceAdi": "AKSARAY"
+ },
+ {
+  "sehirId": 504,
+  "sehirAdi": "AKSARAY",
+  "ilceId": 9194,
+  "ilceAdi": "ESKİL"
+ },
+ {
+  "sehirId": 504,
+  "sehirAdi": "AKSARAY",
+  "ilceId": 9195,
+  "ilceAdi": "GÜLAĞAÇ"
+ },
+ {
+  "sehirId": 504,
+  "sehirAdi": "AKSARAY",
+  "ilceId": 9196,
+  "ilceAdi": "GÜZELYURT"
+ },
+ {
+  "sehirId": 504,
+  "sehirAdi": "AKSARAY",
+  "ilceId": 17877,
+  "ilceAdi": "ORTAKÖY"
+ },
+ {
+  "sehirId": 504,
+  "sehirAdi": "AKSARAY",
+  "ilceId": 9197,
+  "ilceAdi": "SARIYAHŞİ"
+ },
+ {
+  "sehirId": 504,
+  "sehirAdi": "AKSARAY",
+  "ilceId": 20069,
+  "ilceAdi": "SULTANHANI"
+ },
+ {
+  "sehirId": 505,
+  "sehirAdi": "AMASYA",
+  "ilceId": 9198,
+  "ilceAdi": "AMASYA"
+ },
+ {
+  "sehirId": 505,
+  "sehirAdi": "AMASYA",
+  "ilceId": 9199,
+  "ilceAdi": "GÖYNÜCEK"
+ },
+ {
+  "sehirId": 505,
+  "sehirAdi": "AMASYA",
+  "ilceId": 9200,
+  "ilceAdi": "GÜMÜŞHACIKÖY"
+ },
+ {
+  "sehirId": 505,
+  "sehirAdi": "AMASYA",
+  "ilceId": 9201,
+  "ilceAdi": "HAMAMÖZÜ"
+ },
+ {
+  "sehirId": 505,
+  "sehirAdi": "AMASYA",
+  "ilceId": 9202,
+  "ilceAdi": "MERZİFON"
+ },
+ {
+  "sehirId": 505,
+  "sehirAdi": "AMASYA",
+  "ilceId": 9203,
+  "ilceAdi": "SULUOVA"
+ },
+ {
+  "sehirId": 505,
+  "sehirAdi": "AMASYA",
+  "ilceId": 9204,
+  "ilceAdi": "TAŞOVA"
+ },
+ {
+  "sehirId": 506,
+  "sehirAdi": "ANKARA",
+  "ilceId": 9205,
+  "ilceAdi": "AKYURT"
+ },
+ {
+  "sehirId": 506,
+  "sehirAdi": "ANKARA",
+  "ilceId": 9206,
+  "ilceAdi": "ANKARA"
+ },
+ {
+  "sehirId": 506,
+  "sehirAdi": "ANKARA",
+  "ilceId": 9207,
+  "ilceAdi": "AYAŞ"
+ },
+ {
+  "sehirId": 506,
+  "sehirAdi": "ANKARA",
+  "ilceId": 9208,
+  "ilceAdi": "BALA"
+ },
+ {
+  "sehirId": 506,
+  "sehirAdi": "ANKARA",
+  "ilceId": 9209,
+  "ilceAdi": "BEYPAZARI"
+ },
+ {
+  "sehirId": 506,
+  "sehirAdi": "ANKARA",
+  "ilceId": 9210,
+  "ilceAdi": "ÇAMLIDERE"
+ },
+ {
+  "sehirId": 506,
+  "sehirAdi": "ANKARA",
+  "ilceId": 9211,
+  "ilceAdi": "CUBUK"
+ },
+ {
+  "sehirId": 506,
+  "sehirAdi": "ANKARA",
+  "ilceId": 9212,
+  "ilceAdi": "ELMADAĞ"
+ },
+ {
+  "sehirId": 506,
+  "sehirAdi": "ANKARA",
+  "ilceId": 9213,
+  "ilceAdi": "EVREN"
+ },
+ {
+  "sehirId": 506,
+  "sehirAdi": "ANKARA",
+  "ilceId": 9214,
+  "ilceAdi": "GÜDÜL"
+ },
+ {
+  "sehirId": 506,
+  "sehirAdi": "ANKARA",
+  "ilceId": 9215,
+  "ilceAdi": "HAYMANA"
+ },
+ {
+  "sehirId": 506,
+  "sehirAdi": "ANKARA",
+  "ilceId": 9217,
+  "ilceAdi": "KAHRAMANKAZAN"
+ },
+ {
+  "sehirId": 506,
+  "sehirAdi": "ANKARA",
+  "ilceId": 9216,
+  "ilceAdi": "KALECİK"
+ },
+ {
+  "sehirId": 506,
+  "sehirAdi": "ANKARA",
+  "ilceId": 9218,
+  "ilceAdi": "KIZILCAHAMAM"
+ },
+ {
+  "sehirId": 506,
+  "sehirAdi": "ANKARA",
+  "ilceId": 9219,
+  "ilceAdi": "NALLIHAN"
+ },
+ {
+  "sehirId": 506,
+  "sehirAdi": "ANKARA",
+  "ilceId": 9220,
+  "ilceAdi": "POLATLI"
+ },
+ {
+  "sehirId": 506,
+  "sehirAdi": "ANKARA",
+  "ilceId": 9221,
+  "ilceAdi": "ŞEREFLİKOÇHİSAR"
+ },
+ {
+  "sehirId": 507,
+  "sehirAdi": "ANTALYA",
+  "ilceId": 9222,
+  "ilceAdi": "AKSEKİ"
+ },
+ {
+  "sehirId": 507,
+  "sehirAdi": "ANTALYA",
+  "ilceId": 9223,
+  "ilceAdi": "AKSU"
+ },
+ {
+  "sehirId": 507,
+  "sehirAdi": "ANTALYA",
+  "ilceId": 9224,
+  "ilceAdi": "ALANYA"
+ },
+ {
+  "sehirId": 507,
+  "sehirAdi": "ANTALYA",
+  "ilceId": 9225,
+  "ilceAdi": "ANTALYA"
+ },
+ {
+  "sehirId": 507,
+  "sehirAdi": "ANTALYA",
+  "ilceId": 9226,
+  "ilceAdi": "DEMRE"
+ },
+ {
+  "sehirId": 507,
+  "sehirAdi": "ANTALYA",
+  "ilceId": 9227,
+  "ilceAdi": "ELMALI"
+ },
+ {
+  "sehirId": 507,
+  "sehirAdi": "ANTALYA",
+  "ilceId": 9228,
+  "ilceAdi": "FİNİKE"
+ },
+ {
+  "sehirId": 507,
+  "sehirAdi": "ANTALYA",
+  "ilceId": 9229,
+  "ilceAdi": "GAZİPAŞA"
+ },
+ {
+  "sehirId": 507,
+  "sehirAdi": "ANTALYA",
+  "ilceId": 9230,
+  "ilceAdi": "GÜNDOĞMUŞ"
+ },
+ {
+  "sehirId": 507,
+  "sehirAdi": "ANTALYA",
+  "ilceId": 9231,
+  "ilceAdi": "İBRADI"
+ },
+ {
+  "sehirId": 507,
+  "sehirAdi": "ANTALYA",
+  "ilceId": 9232,
+  "ilceAdi": "KAŞ"
+ },
+ {
+  "sehirId": 507,
+  "sehirAdi": "ANTALYA",
+  "ilceId": 9233,
+  "ilceAdi": "KEMER"
+ },
+ {
+  "sehirId": 507,
+  "sehirAdi": "ANTALYA",
+  "ilceId": 9234,
+  "ilceAdi": "KORKUTELİ"
+ },
+ {
+  "sehirId": 507,
+  "sehirAdi": "ANTALYA",
+  "ilceId": 9235,
+  "ilceAdi": "KUMLUCA"
+ },
+ {
+  "sehirId": 507,
+  "sehirAdi": "ANTALYA",
+  "ilceId": 9236,
+  "ilceAdi": "MANAVGAT"
+ },
+ {
+  "sehirId": 507,
+  "sehirAdi": "ANTALYA",
+  "ilceId": 9237,
+  "ilceAdi": "SERİK"
+ },
+ {
+  "sehirId": 508,
+  "sehirAdi": "ARDAHAN",
+  "ilceId": 9238,
+  "ilceAdi": "ARDAHAN"
+ },
+ {
+  "sehirId": 508,
+  "sehirAdi": "ARDAHAN",
+  "ilceId": 9239,
+  "ilceAdi": "ÇILDIR"
+ },
+ {
+  "sehirId": 508,
+  "sehirAdi": "ARDAHAN",
+  "ilceId": 9240,
+  "ilceAdi": "DAMAL"
+ },
+ {
+  "sehirId": 508,
+  "sehirAdi": "ARDAHAN",
+  "ilceId": 9241,
+  "ilceAdi": "GÖLE"
+ },
+ {
+  "sehirId": 508,
+  "sehirAdi": "ARDAHAN",
+  "ilceId": 9242,
+  "ilceAdi": "HANAK"
+ },
+ {
+  "sehirId": 508,
+  "sehirAdi": "ARDAHAN",
+  "ilceId": 9243,
+  "ilceAdi": "POSOF"
+ },
+ {
+  "sehirId": 509,
+  "sehirAdi": "ARTVİN",
+  "ilceId": 9244,
+  "ilceAdi": "ARDANUÇ"
+ },
+ {
+  "sehirId": 509,
+  "sehirAdi": "ARTVİN",
+  "ilceId": 9245,
+  "ilceAdi": "ARHAVİ"
+ },
+ {
+  "sehirId": 509,
+  "sehirAdi": "ARTVİN",
+  "ilceId": 9246,
+  "ilceAdi": "ARTVİN"
+ },
+ {
+  "sehirId": 509,
+  "sehirAdi": "ARTVİN",
+  "ilceId": 9247,
+  "ilceAdi": "BORÇKA"
+ },
+ {
+  "sehirId": 509,
+  "sehirAdi": "ARTVİN",
+  "ilceId": 9248,
+  "ilceAdi": "HOPA"
+ },
+ {
+  "sehirId": 509,
+  "sehirAdi": "ARTVİN",
+  "ilceId": 20070,
+  "ilceAdi": "KEMALPAŞA"
+ },
+ {
+  "sehirId": 509,
+  "sehirAdi": "ARTVİN",
+  "ilceId": 9249,
+  "ilceAdi": "MURGUL"
+ },
+ {
+  "sehirId": 509,
+  "sehirAdi": "ARTVİN",
+  "ilceId": 9250,
+  "ilceAdi": "ŞAVŞAT"
+ },
+ {
+  "sehirId": 509,
+  "sehirAdi": "ARTVİN",
+  "ilceId": 9251,
+  "ilceAdi": "YUSUFELİ"
+ },
+ {
+  "sehirId": 510,
+  "sehirAdi": "AYDIN",
+  "ilceId": 9252,
+  "ilceAdi": "AYDIN"
+ },
+ {
+  "sehirId": 510,
+  "sehirAdi": "AYDIN",
+  "ilceId": 9253,
+  "ilceAdi": "BOZDOĞAN"
+ },
+ {
+  "sehirId": 510,
+  "sehirAdi": "AYDIN",
+  "ilceId": 9254,
+  "ilceAdi": "BUHARKENT"
+ },
+ {
+  "sehirId": 510,
+  "sehirAdi": "AYDIN",
+  "ilceId": 9255,
+  "ilceAdi": "ÇİNE"
+ },
+ {
+  "sehirId": 510,
+  "sehirAdi": "AYDIN",
+  "ilceId": 9256,
+  "ilceAdi": "DİDİM"
+ },
+ {
+  "sehirId": 510,
+  "sehirAdi": "AYDIN",
+  "ilceId": 9257,
+  "ilceAdi": "GERMENCİK"
+ },
+ {
+  "sehirId": 510,
+  "sehirAdi": "AYDIN",
+  "ilceId": 9258,
+  "ilceAdi": "İNCİRLİOVA"
+ },
+ {
+  "sehirId": 510,
+  "sehirAdi": "AYDIN",
+  "ilceId": 9259,
+  "ilceAdi": "KARACASU"
+ },
+ {
+  "sehirId": 510,
+  "sehirAdi": "AYDIN",
+  "ilceId": 9260,
+  "ilceAdi": "KARPUZLU"
+ },
+ {
+  "sehirId": 510,
+  "sehirAdi": "AYDIN",
+  "ilceId": 9261,
+  "ilceAdi": "KOÇARLI"
+ },
+ {
+  "sehirId": 510,
+  "sehirAdi": "AYDIN",
+  "ilceId": 9262,
+  "ilceAdi": "KÖŞK"
+ },
+ {
+  "sehirId": 510,
+  "sehirAdi": "AYDIN",
+  "ilceId": 9263,
+  "ilceAdi": "KUŞADASI"
+ },
+ {
+  "sehirId": 510,
+  "sehirAdi": "AYDIN",
+  "ilceId": 9264,
+  "ilceAdi": "KUYUCAK"
+ },
+ {
+  "sehirId": 510,
+  "sehirAdi": "AYDIN",
+  "ilceId": 9265,
+  "ilceAdi": "NAZİLLİ"
+ },
+ {
+  "sehirId": 510,
+  "sehirAdi": "AYDIN",
+  "ilceId": 9266,
+  "ilceAdi": "SÖKE"
+ },
+ {
+  "sehirId": 510,
+  "sehirAdi": "AYDIN",
+  "ilceId": 9267,
+  "ilceAdi": "SULTANHİSAR"
+ },
+ {
+  "sehirId": 510,
+  "sehirAdi": "AYDIN",
+  "ilceId": 9268,
+  "ilceAdi": "YENİPAZAR (A)"
+ },
+ {
+  "sehirId": 511,
+  "sehirAdi": "BALIKESİR",
+  "ilceId": 9269,
+  "ilceAdi": "AYVALIK"
+ },
+ {
+  "sehirId": 511,
+  "sehirAdi": "BALIKESİR",
+  "ilceId": 9270,
+  "ilceAdi": "BALIKESİR"
+ },
+ {
+  "sehirId": 511,
+  "sehirAdi": "BALIKESİR",
+  "ilceId": 9271,
+  "ilceAdi": "BALYA"
+ },
+ {
+  "sehirId": 511,
+  "sehirAdi": "BALIKESİR",
+  "ilceId": 17917,
+  "ilceAdi": "BANDIRMA"
+ },
+ {
+  "sehirId": 511,
+  "sehirAdi": "BALIKESİR",
+  "ilceId": 9272,
+  "ilceAdi": "BİGADİÇ"
+ },
+ {
+  "sehirId": 511,
+  "sehirAdi": "BALIKESİR",
+  "ilceId": 9273,
+  "ilceAdi": "BURHANİYE"
+ },
+ {
+  "sehirId": 511,
+  "sehirAdi": "BALIKESİR",
+  "ilceId": 9274,
+  "ilceAdi": "DURSUNBEY"
+ },
+ {
+  "sehirId": 511,
+  "sehirAdi": "BALIKESİR",
+  "ilceId": 9275,
+  "ilceAdi": "EDREMİT"
+ },
+ {
+  "sehirId": 511,
+  "sehirAdi": "BALIKESİR",
+  "ilceId": 17881,
+  "ilceAdi": "ERDEK"
+ },
+ {
+  "sehirId": 511,
+  "sehirAdi": "BALIKESİR",
+  "ilceId": 9276,
+  "ilceAdi": "GÖMEÇ"
+ },
+ {
+  "sehirId": 511,
+  "sehirAdi": "BALIKESİR",
+  "ilceId": 9277,
+  "ilceAdi": "GÖNEN"
+ },
+ {
+  "sehirId": 511,
+  "sehirAdi": "BALIKESİR",
+  "ilceId": 9278,
+  "ilceAdi": "HAVRAN"
+ },
+ {
+  "sehirId": 511,
+  "sehirAdi": "BALIKESİR",
+  "ilceId": 9279,
+  "ilceAdi": "İVRİNDİ"
+ },
+ {
+  "sehirId": 511,
+  "sehirAdi": "BALIKESİR",
+  "ilceId": 9280,
+  "ilceAdi": "KEPSUT"
+ },
+ {
+  "sehirId": 511,
+  "sehirAdi": "BALIKESİR",
+  "ilceId": 17918,
+  "ilceAdi": "MANYAS"
+ },
+ {
+  "sehirId": 511,
+  "sehirAdi": "BALIKESİR",
+  "ilceId": 9281,
+  "ilceAdi": "MARMARA"
+ },
+ {
+  "sehirId": 511,
+  "sehirAdi": "BALIKESİR",
+  "ilceId": 9282,
+  "ilceAdi": "SAVAŞTEPE"
+ },
+ {
+  "sehirId": 511,
+  "sehirAdi": "BALIKESİR",
+  "ilceId": 9283,
+  "ilceAdi": "SINDIRGI"
+ },
+ {
+  "sehirId": 511,
+  "sehirAdi": "BALIKESİR",
+  "ilceId": 9284,
+  "ilceAdi": "SUSURLUK"
+ },
+ {
+  "sehirId": 512,
+  "sehirAdi": "BARTIN",
+  "ilceId": 9285,
+  "ilceAdi": "BARTIN"
+ },
+ {
+  "sehirId": 512,
+  "sehirAdi": "BARTIN",
+  "ilceId": 9286,
+  "ilceAdi": "KURUCAŞİLE"
+ },
+ {
+  "sehirId": 512,
+  "sehirAdi": "BARTIN",
+  "ilceId": 9287,
+  "ilceAdi": "ULUS"
+ },
+ {
+  "sehirId": 513,
+  "sehirAdi": "BATMAN",
+  "ilceId": 9288,
+  "ilceAdi": "BATMAN"
+ },
+ {
+  "sehirId": 513,
+  "sehirAdi": "BATMAN",
+  "ilceId": 9289,
+  "ilceAdi": "BEŞİRİ"
+ },
+ {
+  "sehirId": 513,
+  "sehirAdi": "BATMAN",
+  "ilceId": 9290,
+  "ilceAdi": "GERCÜŞ"
+ },
+ {
+  "sehirId": 513,
+  "sehirAdi": "BATMAN",
+  "ilceId": 9291,
+  "ilceAdi": "HASANKEYF"
+ },
+ {
+  "sehirId": 513,
+  "sehirAdi": "BATMAN",
+  "ilceId": 9292,
+  "ilceAdi": "KOZLUK"
+ },
+ {
+  "sehirId": 513,
+  "sehirAdi": "BATMAN",
+  "ilceId": 9293,
+  "ilceAdi": "SASON"
+ },
+ {
+  "sehirId": 514,
+  "sehirAdi": "BAYBURT",
+  "ilceId": 9294,
+  "ilceAdi": "AYDINTEPE"
+ },
+ {
+  "sehirId": 514,
+  "sehirAdi": "BAYBURT",
+  "ilceId": 9295,
+  "ilceAdi": "BAYBURT"
+ },
+ {
+  "sehirId": 514,
+  "sehirAdi": "BAYBURT",
+  "ilceId": 9296,
+  "ilceAdi": "DEMİRÖZÜ"
+ },
+ {
+  "sehirId": 515,
+  "sehirAdi": "BİLECİK",
+  "ilceId": 9297,
+  "ilceAdi": "BİLECİK"
+ },
+ {
+  "sehirId": 515,
+  "sehirAdi": "BİLECİK",
+  "ilceId": 9298,
+  "ilceAdi": "BOZÜYÜK"
+ },
+ {
+  "sehirId": 515,
+  "sehirAdi": "BİLECİK",
+  "ilceId": 9299,
+  "ilceAdi": "GÖLPAZARI"
+ },
+ {
+  "sehirId": 515,
+  "sehirAdi": "BİLECİK",
+  "ilceId": 9300,
+  "ilceAdi": "İNHİSAR"
+ },
+ {
+  "sehirId": 515,
+  "sehirAdi": "BİLECİK",
+  "ilceId": 17895,
+  "ilceAdi": "OSMANELİ"
+ },
+ {
+  "sehirId": 515,
+  "sehirAdi": "BİLECİK",
+  "ilceId": 17896,
+  "ilceAdi": "PAZARYERİ"
+ },
+ {
+  "sehirId": 515,
+  "sehirAdi": "BİLECİK",
+  "ilceId": 9301,
+  "ilceAdi": "SÖĞÜT"
+ },
+ {
+  "sehirId": 515,
+  "sehirAdi": "BİLECİK",
+  "ilceId": 9302,
+  "ilceAdi": "YENİPAZAR"
+ },
+ {
+  "sehirId": 516,
+  "sehirAdi": "BİNGÖL",
+  "ilceId": 17889,
+  "ilceAdi": "ADAKLI"
+ },
+ {
+  "sehirId": 516,
+  "sehirAdi": "BİNGÖL",
+  "ilceId": 9303,
+  "ilceAdi": "BİNGÖL"
+ },
+ {
+  "sehirId": 516,
+  "sehirAdi": "BİNGÖL",
+  "ilceId": 9304,
+  "ilceAdi": "KARLIOVA"
+ },
+ {
+  "sehirId": 516,
+  "sehirAdi": "BİNGÖL",
+  "ilceId": 9305,
+  "ilceAdi": "KİGI"
+ },
+ {
+  "sehirId": 516,
+  "sehirAdi": "BİNGÖL",
+  "ilceId": 9306,
+  "ilceAdi": "SOLHAN"
+ },
+ {
+  "sehirId": 516,
+  "sehirAdi": "BİNGÖL",
+  "ilceId": 9307,
+  "ilceAdi": "YAYLADERE"
+ },
+ {
+  "sehirId": 516,
+  "sehirAdi": "BİNGÖL",
+  "ilceId": 9308,
+  "ilceAdi": "YEDİSU"
+ },
+ {
+  "sehirId": 517,
+  "sehirAdi": "BİTLİS",
+  "ilceId": 9309,
+  "ilceAdi": "ADİLCEVAZ"
+ },
+ {
+  "sehirId": 517,
+  "sehirAdi": "BİTLİS",
+  "ilceId": 9310,
+  "ilceAdi": "AHLAT"
+ },
+ {
+  "sehirId": 517,
+  "sehirAdi": "BİTLİS",
+  "ilceId": 9311,
+  "ilceAdi": "BİTLİS"
+ },
+ {
+  "sehirId": 517,
+  "sehirAdi": "BİTLİS",
+  "ilceId": 17887,
+  "ilceAdi": "GÜROYMAK"
+ },
+ {
+  "sehirId": 517,
+  "sehirAdi": "BİTLİS",
+  "ilceId": 9312,
+  "ilceAdi": "HİZAN"
+ },
+ {
+  "sehirId": 517,
+  "sehirAdi": "BİTLİS",
+  "ilceId": 9313,
+  "ilceAdi": "MUTKİ"
+ },
+ {
+  "sehirId": 517,
+  "sehirAdi": "BİTLİS",
+  "ilceId": 9314,
+  "ilceAdi": "TATVAN"
+ },
+ {
+  "sehirId": 518,
+  "sehirAdi": "BOLU",
+  "ilceId": 9315,
+  "ilceAdi": "BOLU"
+ },
+ {
+  "sehirId": 518,
+  "sehirAdi": "BOLU",
+  "ilceId": 9316,
+  "ilceAdi": "DÖRTDİVAN"
+ },
+ {
+  "sehirId": 518,
+  "sehirAdi": "BOLU",
+  "ilceId": 9317,
+  "ilceAdi": "GEREDE"
+ },
+ {
+  "sehirId": 518,
+  "sehirAdi": "BOLU",
+  "ilceId": 9318,
+  "ilceAdi": "GÖYNÜK"
+ },
+ {
+  "sehirId": 518,
+  "sehirAdi": "BOLU",
+  "ilceId": 9319,
+  "ilceAdi": "KIBRISCIK"
+ },
+ {
+  "sehirId": 518,
+  "sehirAdi": "BOLU",
+  "ilceId": 9320,
+  "ilceAdi": "MENGEN"
+ },
+ {
+  "sehirId": 518,
+  "sehirAdi": "BOLU",
+  "ilceId": 9321,
+  "ilceAdi": "MUDURNU"
+ },
+ {
+  "sehirId": 518,
+  "sehirAdi": "BOLU",
+  "ilceId": 9322,
+  "ilceAdi": "SEBEN"
+ },
+ {
+  "sehirId": 518,
+  "sehirAdi": "BOLU",
+  "ilceId": 9323,
+  "ilceAdi": "YENİÇAĞA"
+ },
+ {
+  "sehirId": 519,
+  "sehirAdi": "BURDUR",
+  "ilceId": 9324,
+  "ilceAdi": "AĞLASUN"
+ },
+ {
+  "sehirId": 519,
+  "sehirAdi": "BURDUR",
+  "ilceId": 9325,
+  "ilceAdi": "ALTINYAYLA"
+ },
+ {
+  "sehirId": 519,
+  "sehirAdi": "BURDUR",
+  "ilceId": 9326,
+  "ilceAdi": "BUCAK"
+ },
+ {
+  "sehirId": 519,
+  "sehirAdi": "BURDUR",
+  "ilceId": 9327,
+  "ilceAdi": "BURDUR"
+ },
+ {
+  "sehirId": 519,
+  "sehirAdi": "BURDUR",
+  "ilceId": 9328,
+  "ilceAdi": "ÇAVDIR"
+ },
+ {
+  "sehirId": 519,
+  "sehirAdi": "BURDUR",
+  "ilceId": 9329,
+  "ilceAdi": "ÇELTİKCİ"
+ },
+ {
+  "sehirId": 519,
+  "sehirAdi": "BURDUR",
+  "ilceId": 9330,
+  "ilceAdi": "GÖLHİSAR"
+ },
+ {
+  "sehirId": 519,
+  "sehirAdi": "BURDUR",
+  "ilceId": 9331,
+  "ilceAdi": "KARAMANLI"
+ },
+ {
+  "sehirId": 519,
+  "sehirAdi": "BURDUR",
+  "ilceId": 9332,
+  "ilceAdi": "KEMER (B)"
+ },
+ {
+  "sehirId": 519,
+  "sehirAdi": "BURDUR",
+  "ilceId": 9333,
+  "ilceAdi": "TEFENNİ"
+ },
+ {
+  "sehirId": 519,
+  "sehirAdi": "BURDUR",
+  "ilceId": 9334,
+  "ilceAdi": "YEŞİLOVA"
+ },
+ {
+  "sehirId": 520,
+  "sehirAdi": "BURSA",
+  "ilceId": 9335,
+  "ilceAdi": "BURSA"
+ },
+ {
+  "sehirId": 520,
+  "sehirAdi": "BURSA",
+  "ilceId": 9336,
+  "ilceAdi": "BÜYÜK ORHAN"
+ },
+ {
+  "sehirId": 520,
+  "sehirAdi": "BURSA",
+  "ilceId": 9337,
+  "ilceAdi": "GEMLİK"
+ },
+ {
+  "sehirId": 520,
+  "sehirAdi": "BURSA",
+  "ilceId": 9338,
+  "ilceAdi": "HARMANCIK"
+ },
+ {
+  "sehirId": 520,
+  "sehirAdi": "BURSA",
+  "ilceId": 9339,
+  "ilceAdi": "İNEGÖL"
+ },
+ {
+  "sehirId": 520,
+  "sehirAdi": "BURSA",
+  "ilceId": 9340,
+  "ilceAdi": "İZNİK"
+ },
+ {
+  "sehirId": 520,
+  "sehirAdi": "BURSA",
+  "ilceId": 9341,
+  "ilceAdi": "KARACABEY"
+ },
+ {
+  "sehirId": 520,
+  "sehirAdi": "BURSA",
+  "ilceId": 9342,
+  "ilceAdi": "KELES"
+ },
+ {
+  "sehirId": 520,
+  "sehirAdi": "BURSA",
+  "ilceId": 17893,
+  "ilceAdi": "KESTEL"
+ },
+ {
+  "sehirId": 520,
+  "sehirAdi": "BURSA",
+  "ilceId": 9343,
+  "ilceAdi": "MUDANYA"
+ },
+ {
+  "sehirId": 520,
+  "sehirAdi": "BURSA",
+  "ilceId": 9344,
+  "ilceAdi": "MUSTAFA KEMALPAŞA"
+ },
+ {
+  "sehirId": 520,
+  "sehirAdi": "BURSA",
+  "ilceId": 17894,
+  "ilceAdi": "ORHANELİ"
+ },
+ {
+  "sehirId": 520,
+  "sehirAdi": "BURSA",
+  "ilceId": 9345,
+  "ilceAdi": "ORHANGAZİ"
+ },
+ {
+  "sehirId": 520,
+  "sehirAdi": "BURSA",
+  "ilceId": 9346,
+  "ilceAdi": "YENİŞEHİR"
+ },
+ {
+  "sehirId": 521,
+  "sehirAdi": "ÇANAKKALE",
+  "ilceId": 9347,
+  "ilceAdi": "AYVACIK"
+ },
+ {
+  "sehirId": 521,
+  "sehirAdi": "ÇANAKKALE",
+  "ilceId": 9348,
+  "ilceAdi": "BAYRAMİÇ"
+ },
+ {
+  "sehirId": 521,
+  "sehirAdi": "ÇANAKKALE",
+  "ilceId": 9349,
+  "ilceAdi": "BİGA"
+ },
+ {
+  "sehirId": 521,
+  "sehirAdi": "ÇANAKKALE",
+  "ilceId": 9350,
+  "ilceAdi": "BOZCAADA"
+ },
+ {
+  "sehirId": 521,
+  "sehirAdi": "ÇANAKKALE",
+  "ilceId": 9351,
+  "ilceAdi": "ÇAN"
+ },
+ {
+  "sehirId": 521,
+  "sehirAdi": "ÇANAKKALE",
+  "ilceId": 9352,
+  "ilceAdi": "ÇANAKKALE"
+ },
+ {
+  "sehirId": 521,
+  "sehirAdi": "ÇANAKKALE",
+  "ilceId": 17882,
+  "ilceAdi": "EZİNE"
+ },
+ {
+  "sehirId": 521,
+  "sehirAdi": "ÇANAKKALE",
+  "ilceId": 9353,
+  "ilceAdi": "GELİBOLU"
+ },
+ {
+  "sehirId": 521,
+  "sehirAdi": "ÇANAKKALE",
+  "ilceId": 9354,
+  "ilceAdi": "GÖKÇEADA"
+ },
+ {
+  "sehirId": 521,
+  "sehirAdi": "ÇANAKKALE",
+  "ilceId": 9355,
+  "ilceAdi": "LAPSEKİ"
+ },
+ {
+  "sehirId": 521,
+  "sehirAdi": "ÇANAKKALE",
+  "ilceId": 9356,
+  "ilceAdi": "YENİCE"
+ },
+ {
+  "sehirId": 522,
+  "sehirAdi": "ÇANKIRI",
+  "ilceId": 9357,
+  "ilceAdi": "ATKARACALAR"
+ },
+ {
+  "sehirId": 522,
+  "sehirAdi": "ÇANKIRI",
+  "ilceId": 9358,
+  "ilceAdi": "BAYRAMÖREN"
+ },
+ {
+  "sehirId": 522,
+  "sehirAdi": "ÇANKIRI",
+  "ilceId": 9359,
+  "ilceAdi": "ÇANKIRI"
+ },
+ {
+  "sehirId": 522,
+  "sehirAdi": "ÇANKIRI",
+  "ilceId": 9360,
+  "ilceAdi": "CERKEŞ"
+ },
+ {
+  "sehirId": 522,
+  "sehirAdi": "ÇANKIRI",
+  "ilceId": 9361,
+  "ilceAdi": "ILGAZ"
+ },
+ {
+  "sehirId": 522,
+  "sehirAdi": "ÇANKIRI",
+  "ilceId": 9362,
+  "ilceAdi": "KIZILIRMAK"
+ },
+ {
+  "sehirId": 522,
+  "sehirAdi": "ÇANKIRI",
+  "ilceId": 9363,
+  "ilceAdi": "KURŞUNLU"
+ },
+ {
+  "sehirId": 522,
+  "sehirAdi": "ÇANKIRI",
+  "ilceId": 9364,
+  "ilceAdi": "ORTA"
+ },
+ {
+  "sehirId": 522,
+  "sehirAdi": "ÇANKIRI",
+  "ilceId": 9365,
+  "ilceAdi": "ŞABANÖZÜ"
+ },
+ {
+  "sehirId": 522,
+  "sehirAdi": "ÇANKIRI",
+  "ilceId": 9366,
+  "ilceAdi": "YAPRAKLI"
+ },
+ {
+  "sehirId": 523,
+  "sehirAdi": "ÇORUM",
+  "ilceId": 9367,
+  "ilceAdi": "ALACA"
+ },
+ {
+  "sehirId": 523,
+  "sehirAdi": "ÇORUM",
+  "ilceId": 9368,
+  "ilceAdi": "BAYAT"
+ },
+ {
+  "sehirId": 523,
+  "sehirAdi": "ÇORUM",
+  "ilceId": 9369,
+  "ilceAdi": "BOĞAZKALE"
+ },
+ {
+  "sehirId": 523,
+  "sehirAdi": "ÇORUM",
+  "ilceId": 9370,
+  "ilceAdi": "ÇORUM"
+ },
+ {
+  "sehirId": 523,
+  "sehirAdi": "ÇORUM",
+  "ilceId": 9371,
+  "ilceAdi": "DODURGA"
+ },
+ {
+  "sehirId": 523,
+  "sehirAdi": "ÇORUM",
+  "ilceId": 9372,
+  "ilceAdi": "İSKİLİP"
+ },
+ {
+  "sehirId": 523,
+  "sehirAdi": "ÇORUM",
+  "ilceId": 9373,
+  "ilceAdi": "KARGI"
+ },
+ {
+  "sehirId": 523,
+  "sehirAdi": "ÇORUM",
+  "ilceId": 9374,
+  "ilceAdi": "LAÇİN"
+ },
+ {
+  "sehirId": 523,
+  "sehirAdi": "ÇORUM",
+  "ilceId": 9375,
+  "ilceAdi": "MECİTÖZÜ"
+ },
+ {
+  "sehirId": 523,
+  "sehirAdi": "ÇORUM",
+  "ilceId": 9376,
+  "ilceAdi": "OĞUZLAR"
+ },
+ {
+  "sehirId": 523,
+  "sehirAdi": "ÇORUM",
+  "ilceId": 9377,
+  "ilceAdi": "ORTAKÖY"
+ },
+ {
+  "sehirId": 523,
+  "sehirAdi": "ÇORUM",
+  "ilceId": 9378,
+  "ilceAdi": "OSMANCIK"
+ },
+ {
+  "sehirId": 523,
+  "sehirAdi": "ÇORUM",
+  "ilceId": 9379,
+  "ilceAdi": "SUNGURLU"
+ },
+ {
+  "sehirId": 523,
+  "sehirAdi": "ÇORUM",
+  "ilceId": 9380,
+  "ilceAdi": "UĞURLUDAĞ"
+ },
+ {
+  "sehirId": 524,
+  "sehirAdi": "DENİZLİ",
+  "ilceId": 19020,
+  "ilceAdi": "ACIPAYAM"
+ },
+ {
+  "sehirId": 524,
+  "sehirAdi": "DENİZLİ",
+  "ilceId": 9382,
+  "ilceAdi": "BABADAĞ"
+ },
+ {
+  "sehirId": 524,
+  "sehirAdi": "DENİZLİ",
+  "ilceId": 9383,
+  "ilceAdi": "BAKLAN"
+ },
+ {
+  "sehirId": 524,
+  "sehirAdi": "DENİZLİ",
+  "ilceId": 9384,
+  "ilceAdi": "BEKİLLİ"
+ },
+ {
+  "sehirId": 524,
+  "sehirAdi": "DENİZLİ",
+  "ilceId": 9385,
+  "ilceAdi": "BEYAĞAÇ"
+ },
+ {
+  "sehirId": 524,
+  "sehirAdi": "DENİZLİ",
+  "ilceId": 9386,
+  "ilceAdi": "BOZKURT"
+ },
+ {
+  "sehirId": 524,
+  "sehirAdi": "DENİZLİ",
+  "ilceId": 9387,
+  "ilceAdi": "BULDAN"
+ },
+ {
+  "sehirId": 524,
+  "sehirAdi": "DENİZLİ",
+  "ilceId": 9388,
+  "ilceAdi": "ÇAL"
+ },
+ {
+  "sehirId": 524,
+  "sehirAdi": "DENİZLİ",
+  "ilceId": 9389,
+  "ilceAdi": "ÇAMELİ"
+ },
+ {
+  "sehirId": 524,
+  "sehirAdi": "DENİZLİ",
+  "ilceId": 9390,
+  "ilceAdi": "ÇARDAK"
+ },
+ {
+  "sehirId": 524,
+  "sehirAdi": "DENİZLİ",
+  "ilceId": 9391,
+  "ilceAdi": "ÇİVRİL"
+ },
+ {
+  "sehirId": 524,
+  "sehirAdi": "DENİZLİ",
+  "ilceId": 9392,
+  "ilceAdi": "DENİZLİ"
+ },
+ {
+  "sehirId": 524,
+  "sehirAdi": "DENİZLİ",
+  "ilceId": 9381,
+  "ilceAdi": "GÜNEY"
+ },
+ {
+  "sehirId": 524,
+  "sehirAdi": "DENİZLİ",
+  "ilceId": 9393,
+  "ilceAdi": "HONAZ"
+ },
+ {
+  "sehirId": 524,
+  "sehirAdi": "DENİZLİ",
+  "ilceId": 17899,
+  "ilceAdi": "KALE"
+ },
+ {
+  "sehirId": 524,
+  "sehirAdi": "DENİZLİ",
+  "ilceId": 9395,
+  "ilceAdi": "SARAYKÖY"
+ },
+ {
+  "sehirId": 524,
+  "sehirAdi": "DENİZLİ",
+  "ilceId": 9396,
+  "ilceAdi": "SERİNHİSAR"
+ },
+ {
+  "sehirId": 524,
+  "sehirAdi": "DENİZLİ",
+  "ilceId": 17900,
+  "ilceAdi": "TAVAS"
+ },
+ {
+  "sehirId": 525,
+  "sehirAdi": "DİYARBAKIR",
+  "ilceId": 9397,
+  "ilceAdi": "BİSMİL"
+ },
+ {
+  "sehirId": 525,
+  "sehirAdi": "DİYARBAKIR",
+  "ilceId": 9398,
+  "ilceAdi": "ÇERMİK"
+ },
+ {
+  "sehirId": 525,
+  "sehirAdi": "DİYARBAKIR",
+  "ilceId": 9399,
+  "ilceAdi": "ÇINAR"
+ },
+ {
+  "sehirId": 525,
+  "sehirAdi": "DİYARBAKIR",
+  "ilceId": 9400,
+  "ilceAdi": "ÇÜNGÜŞ"
+ },
+ {
+  "sehirId": 525,
+  "sehirAdi": "DİYARBAKIR",
+  "ilceId": 9401,
+  "ilceAdi": "DİCLE"
+ },
+ {
+  "sehirId": 525,
+  "sehirAdi": "DİYARBAKIR",
+  "ilceId": 9402,
+  "ilceAdi": "DİYARBAKIR"
+ },
+ {
+  "sehirId": 525,
+  "sehirAdi": "DİYARBAKIR",
+  "ilceId": 9403,
+  "ilceAdi": "EĞİL"
+ },
+ {
+  "sehirId": 525,
+  "sehirAdi": "DİYARBAKIR",
+  "ilceId": 9404,
+  "ilceAdi": "ERGANİ"
+ },
+ {
+  "sehirId": 525,
+  "sehirAdi": "DİYARBAKIR",
+  "ilceId": 9405,
+  "ilceAdi": "HANİ"
+ },
+ {
+  "sehirId": 525,
+  "sehirAdi": "DİYARBAKIR",
+  "ilceId": 9406,
+  "ilceAdi": "HAZRO"
+ },
+ {
+  "sehirId": 525,
+  "sehirAdi": "DİYARBAKIR",
+  "ilceId": 9407,
+  "ilceAdi": "KOCAKÖY"
+ },
+ {
+  "sehirId": 525,
+  "sehirAdi": "DİYARBAKIR",
+  "ilceId": 9408,
+  "ilceAdi": "KULP"
+ },
+ {
+  "sehirId": 525,
+  "sehirAdi": "DİYARBAKIR",
+  "ilceId": 9409,
+  "ilceAdi": "LİCE"
+ },
+ {
+  "sehirId": 525,
+  "sehirAdi": "DİYARBAKIR",
+  "ilceId": 9410,
+  "ilceAdi": "SİLVAN"
+ },
+ {
+  "sehirId": 526,
+  "sehirAdi": "DÜZCE",
+  "ilceId": 9411,
+  "ilceAdi": "AKÇAKOCA"
+ },
+ {
+  "sehirId": 526,
+  "sehirAdi": "DÜZCE",
+  "ilceId": 9412,
+  "ilceAdi": "ÇİLİMLİ"
+ },
+ {
+  "sehirId": 526,
+  "sehirAdi": "DÜZCE",
+  "ilceId": 9413,
+  "ilceAdi": "CUMAYERİ"
+ },
+ {
+  "sehirId": 526,
+  "sehirAdi": "DÜZCE",
+  "ilceId": 9414,
+  "ilceAdi": "DÜZCE"
+ },
+ {
+  "sehirId": 526,
+  "sehirAdi": "DÜZCE",
+  "ilceId": 9415,
+  "ilceAdi": "GÖLYAKA"
+ },
+ {
+  "sehirId": 526,
+  "sehirAdi": "DÜZCE",
+  "ilceId": 9416,
+  "ilceAdi": "GÜMÜŞOVA"
+ },
+ {
+  "sehirId": 526,
+  "sehirAdi": "DÜZCE",
+  "ilceId": 9417,
+  "ilceAdi": "KAYNAŞLI"
+ },
+ {
+  "sehirId": 526,
+  "sehirAdi": "DÜZCE",
+  "ilceId": 9418,
+  "ilceAdi": "YIĞILCA"
+ },
+ {
+  "sehirId": 527,
+  "sehirAdi": "EDİRNE",
+  "ilceId": 9419,
+  "ilceAdi": "EDİRNE"
+ },
+ {
+  "sehirId": 527,
+  "sehirAdi": "EDİRNE",
+  "ilceId": 9420,
+  "ilceAdi": "ENEZ"
+ },
+ {
+  "sehirId": 527,
+  "sehirAdi": "EDİRNE",
+  "ilceId": 9421,
+  "ilceAdi": "HAVSA"
+ },
+ {
+  "sehirId": 527,
+  "sehirAdi": "EDİRNE",
+  "ilceId": 9422,
+  "ilceAdi": "İPSALA"
+ },
+ {
+  "sehirId": 527,
+  "sehirAdi": "EDİRNE",
+  "ilceId": 9423,
+  "ilceAdi": "KEŞAN"
+ },
+ {
+  "sehirId": 527,
+  "sehirAdi": "EDİRNE",
+  "ilceId": 9424,
+  "ilceAdi": "LALAPAŞA"
+ },
+ {
+  "sehirId": 527,
+  "sehirAdi": "EDİRNE",
+  "ilceId": 9425,
+  "ilceAdi": "MERİÇ"
+ },
+ {
+  "sehirId": 527,
+  "sehirAdi": "EDİRNE",
+  "ilceId": 9426,
+  "ilceAdi": "SÜLOĞLU"
+ },
+ {
+  "sehirId": 527,
+  "sehirAdi": "EDİRNE",
+  "ilceId": 9427,
+  "ilceAdi": "UZUNKÖPRÜ"
+ },
+ {
+  "sehirId": 528,
+  "sehirAdi": "ELAZIĞ",
+  "ilceId": 9428,
+  "ilceAdi": "AĞIN"
+ },
+ {
+  "sehirId": 528,
+  "sehirAdi": "ELAZIĞ",
+  "ilceId": 9429,
+  "ilceAdi": "ALACAKAYA"
+ },
+ {
+  "sehirId": 528,
+  "sehirAdi": "ELAZIĞ",
+  "ilceId": 9430,
+  "ilceAdi": "ARICAK"
+ },
+ {
+  "sehirId": 528,
+  "sehirAdi": "ELAZIĞ",
+  "ilceId": 9431,
+  "ilceAdi": "BASKİL"
+ },
+ {
+  "sehirId": 528,
+  "sehirAdi": "ELAZIĞ",
+  "ilceId": 9432,
+  "ilceAdi": "ELAZIĞ"
+ },
+ {
+  "sehirId": 528,
+  "sehirAdi": "ELAZIĞ",
+  "ilceId": 9433,
+  "ilceAdi": "KARAKOÇAN"
+ },
+ {
+  "sehirId": 528,
+  "sehirAdi": "ELAZIĞ",
+  "ilceId": 9434,
+  "ilceAdi": "KEBAN"
+ },
+ {
+  "sehirId": 528,
+  "sehirAdi": "ELAZIĞ",
+  "ilceId": 9435,
+  "ilceAdi": "KOVANCILAR"
+ },
+ {
+  "sehirId": 528,
+  "sehirAdi": "ELAZIĞ",
+  "ilceId": 9436,
+  "ilceAdi": "MADEN"
+ },
+ {
+  "sehirId": 528,
+  "sehirAdi": "ELAZIĞ",
+  "ilceId": 9437,
+  "ilceAdi": "PALU"
+ },
+ {
+  "sehirId": 528,
+  "sehirAdi": "ELAZIĞ",
+  "ilceId": 9438,
+  "ilceAdi": "SİVRİCE"
+ },
+ {
+  "sehirId": 529,
+  "sehirAdi": "ERZİNCAN",
+  "ilceId": 9439,
+  "ilceAdi": "ÇAYIRLI"
+ },
+ {
+  "sehirId": 529,
+  "sehirAdi": "ERZİNCAN",
+  "ilceId": 9440,
+  "ilceAdi": "ERZİNCAN"
+ },
+ {
+  "sehirId": 529,
+  "sehirAdi": "ERZİNCAN",
+  "ilceId": 9441,
+  "ilceAdi": "İLİÇ"
+ },
+ {
+  "sehirId": 529,
+  "sehirAdi": "ERZİNCAN",
+  "ilceId": 9442,
+  "ilceAdi": "KEMAH"
+ },
+ {
+  "sehirId": 529,
+  "sehirAdi": "ERZİNCAN",
+  "ilceId": 9443,
+  "ilceAdi": "KEMALİYE"
+ },
+ {
+  "sehirId": 529,
+  "sehirAdi": "ERZİNCAN",
+  "ilceId": 9444,
+  "ilceAdi": "OTLUKBELİ"
+ },
+ {
+  "sehirId": 529,
+  "sehirAdi": "ERZİNCAN",
+  "ilceId": 9445,
+  "ilceAdi": "REFAHİYE"
+ },
+ {
+  "sehirId": 529,
+  "sehirAdi": "ERZİNCAN",
+  "ilceId": 9446,
+  "ilceAdi": "TERCAN"
+ },
+ {
+  "sehirId": 529,
+  "sehirAdi": "ERZİNCAN",
+  "ilceId": 9447,
+  "ilceAdi": "ÜZÜMLÜ"
+ },
+ {
+  "sehirId": 530,
+  "sehirAdi": "ERZURUM",
+  "ilceId": 9448,
+  "ilceAdi": "AŞKALE"
+ },
+ {
+  "sehirId": 530,
+  "sehirAdi": "ERZURUM",
+  "ilceId": 9449,
+  "ilceAdi": "AZİZİYE"
+ },
+ {
+  "sehirId": 530,
+  "sehirAdi": "ERZURUM",
+  "ilceId": 9450,
+  "ilceAdi": "ÇAT"
+ },
+ {
+  "sehirId": 530,
+  "sehirAdi": "ERZURUM",
+  "ilceId": 9451,
+  "ilceAdi": "ERZURUM"
+ },
+ {
+  "sehirId": 530,
+  "sehirAdi": "ERZURUM",
+  "ilceId": 9452,
+  "ilceAdi": "HINIS"
+ },
+ {
+  "sehirId": 530,
+  "sehirAdi": "ERZURUM",
+  "ilceId": 9453,
+  "ilceAdi": "HORASAN"
+ },
+ {
+  "sehirId": 530,
+  "sehirAdi": "ERZURUM",
+  "ilceId": 9454,
+  "ilceAdi": "İSPİR"
+ },
+ {
+  "sehirId": 530,
+  "sehirAdi": "ERZURUM",
+  "ilceId": 9455,
+  "ilceAdi": "KARAÇOBAN"
+ },
+ {
+  "sehirId": 530,
+  "sehirAdi": "ERZURUM",
+  "ilceId": 9456,
+  "ilceAdi": "KARAYAZI"
+ },
+ {
+  "sehirId": 530,
+  "sehirAdi": "ERZURUM",
+  "ilceId": 9457,
+  "ilceAdi": "KÖPRÜKÖY"
+ },
+ {
+  "sehirId": 530,
+  "sehirAdi": "ERZURUM",
+  "ilceId": 9458,
+  "ilceAdi": "NARMAN"
+ },
+ {
+  "sehirId": 530,
+  "sehirAdi": "ERZURUM",
+  "ilceId": 9459,
+  "ilceAdi": "OLTU"
+ },
+ {
+  "sehirId": 530,
+  "sehirAdi": "ERZURUM",
+  "ilceId": 9460,
+  "ilceAdi": "OLUR"
+ },
+ {
+  "sehirId": 530,
+  "sehirAdi": "ERZURUM",
+  "ilceId": 9461,
+  "ilceAdi": "PASİNLER"
+ },
+ {
+  "sehirId": 530,
+  "sehirAdi": "ERZURUM",
+  "ilceId": 9462,
+  "ilceAdi": "PAZARYOLU"
+ },
+ {
+  "sehirId": 530,
+  "sehirAdi": "ERZURUM",
+  "ilceId": 9463,
+  "ilceAdi": "ŞENKAYA"
+ },
+ {
+  "sehirId": 530,
+  "sehirAdi": "ERZURUM",
+  "ilceId": 9464,
+  "ilceAdi": "TEKMAN"
+ },
+ {
+  "sehirId": 530,
+  "sehirAdi": "ERZURUM",
+  "ilceId": 9465,
+  "ilceAdi": "TORTUM"
+ },
+ {
+  "sehirId": 530,
+  "sehirAdi": "ERZURUM",
+  "ilceId": 9466,
+  "ilceAdi": "UZUNDERE"
+ },
+ {
+  "sehirId": 531,
+  "sehirAdi": "ESKİŞEHİR",
+  "ilceId": 9467,
+  "ilceAdi": "ALPU"
+ },
+ {
+  "sehirId": 531,
+  "sehirAdi": "ESKİŞEHİR",
+  "ilceId": 9468,
+  "ilceAdi": "BEYLİKOVA"
+ },
+ {
+  "sehirId": 531,
+  "sehirAdi": "ESKİŞEHİR",
+  "ilceId": 9469,
+  "ilceAdi": "ÇİFTELER"
+ },
+ {
+  "sehirId": 531,
+  "sehirAdi": "ESKİŞEHİR",
+  "ilceId": 9470,
+  "ilceAdi": "ESKİŞEHİR"
+ },
+ {
+  "sehirId": 531,
+  "sehirAdi": "ESKİŞEHİR",
+  "ilceId": 9471,
+  "ilceAdi": "GÜNYÜZÜ"
+ },
+ {
+  "sehirId": 531,
+  "sehirAdi": "ESKİŞEHİR",
+  "ilceId": 9472,
+  "ilceAdi": "HAN"
+ },
+ {
+  "sehirId": 531,
+  "sehirAdi": "ESKİŞEHİR",
+  "ilceId": 9473,
+  "ilceAdi": "İNÖNÜ"
+ },
+ {
+  "sehirId": 531,
+  "sehirAdi": "ESKİŞEHİR",
+  "ilceId": 9474,
+  "ilceAdi": "MAHMUDİYE"
+ },
+ {
+  "sehirId": 531,
+  "sehirAdi": "ESKİŞEHİR",
+  "ilceId": 33292,
+  "ilceAdi": "MİHALGAZİ"
+ },
+ {
+  "sehirId": 531,
+  "sehirAdi": "ESKİŞEHİR",
+  "ilceId": 9475,
+  "ilceAdi": "MİHALIÇÇIK"
+ },
+ {
+  "sehirId": 531,
+  "sehirAdi": "ESKİŞEHİR",
+  "ilceId": 17919,
+  "ilceAdi": "SARICAKAYA"
+ },
+ {
+  "sehirId": 531,
+  "sehirAdi": "ESKİŞEHİR",
+  "ilceId": 9476,
+  "ilceAdi": "SEYİTGAZİ"
+ },
+ {
+  "sehirId": 531,
+  "sehirAdi": "ESKİŞEHİR",
+  "ilceId": 9477,
+  "ilceAdi": "SİVRİHİSAR"
+ },
+ {
+  "sehirId": 532,
+  "sehirAdi": "GAZİANTEP",
+  "ilceId": 9478,
+  "ilceAdi": "ARABAN"
+ },
+ {
+  "sehirId": 532,
+  "sehirAdi": "GAZİANTEP",
+  "ilceId": 9479,
+  "ilceAdi": "GAZİANTEP"
+ },
+ {
+  "sehirId": 532,
+  "sehirAdi": "GAZİANTEP",
+  "ilceId": 9480,
+  "ilceAdi": "İSLAHİYE"
+ },
+ {
+  "sehirId": 532,
+  "sehirAdi": "GAZİANTEP",
+  "ilceId": 9481,
+  "ilceAdi": "KARKAMIŞ"
+ },
+ {
+  "sehirId": 532,
+  "sehirAdi": "GAZİANTEP",
+  "ilceId": 9482,
+  "ilceAdi": "NİZİP"
+ },
+ {
+  "sehirId": 532,
+  "sehirAdi": "GAZİANTEP",
+  "ilceId": 9483,
+  "ilceAdi": "NURDAĞI"
+ },
+ {
+  "sehirId": 532,
+  "sehirAdi": "GAZİANTEP",
+  "ilceId": 9484,
+  "ilceAdi": "OĞUZELİ"
+ },
+ {
+  "sehirId": 532,
+  "sehirAdi": "GAZİANTEP",
+  "ilceId": 9485,
+  "ilceAdi": "YAVUZELİ"
+ },
+ {
+  "sehirId": 533,
+  "sehirAdi": "GİRESUN",
+  "ilceId": 9486,
+  "ilceAdi": "ALUCRA"
+ },
+ {
+  "sehirId": 533,
+  "sehirAdi": "GİRESUN",
+  "ilceId": 9487,
+  "ilceAdi": "BULANCAK"
+ },
+ {
+  "sehirId": 533,
+  "sehirAdi": "GİRESUN",
+  "ilceId": 9488,
+  "ilceAdi": "ÇAMOLUK"
+ },
+ {
+  "sehirId": 533,
+  "sehirAdi": "GİRESUN",
+  "ilceId": 9489,
+  "ilceAdi": "ÇANAKÇI"
+ },
+ {
+  "sehirId": 533,
+  "sehirAdi": "GİRESUN",
+  "ilceId": 9490,
+  "ilceAdi": "DERELİ"
+ },
+ {
+  "sehirId": 533,
+  "sehirAdi": "GİRESUN",
+  "ilceId": 9491,
+  "ilceAdi": "DOĞANKENT"
+ },
+ {
+  "sehirId": 533,
+  "sehirAdi": "GİRESUN",
+  "ilceId": 9492,
+  "ilceAdi": "ESPİYE"
+ },
+ {
+  "sehirId": 533,
+  "sehirAdi": "GİRESUN",
+  "ilceId": 9493,
+  "ilceAdi": "EYNESİL"
+ },
+ {
+  "sehirId": 533,
+  "sehirAdi": "GİRESUN",
+  "ilceId": 9494,
+  "ilceAdi": "GİRESUN"
+ },
+ {
+  "sehirId": 533,
+  "sehirAdi": "GİRESUN",
+  "ilceId": 9495,
+  "ilceAdi": "GÖRELE"
+ },
+ {
+  "sehirId": 533,
+  "sehirAdi": "GİRESUN",
+  "ilceId": 9496,
+  "ilceAdi": "GÜCE"
+ },
+ {
+  "sehirId": 533,
+  "sehirAdi": "GİRESUN",
+  "ilceId": 9497,
+  "ilceAdi": "KEŞAP"
+ },
+ {
+  "sehirId": 533,
+  "sehirAdi": "GİRESUN",
+  "ilceId": 9498,
+  "ilceAdi": "PİRAZİZ"
+ },
+ {
+  "sehirId": 533,
+  "sehirAdi": "GİRESUN",
+  "ilceId": 16706,
+  "ilceAdi": "ŞEBİNKARAHİSAR"
+ },
+ {
+  "sehirId": 533,
+  "sehirAdi": "GİRESUN",
+  "ilceId": 9499,
+  "ilceAdi": "TİREBOLU"
+ },
+ {
+  "sehirId": 533,
+  "sehirAdi": "GİRESUN",
+  "ilceId": 9500,
+  "ilceAdi": "YAĞLIDERE"
+ },
+ {
+  "sehirId": 534,
+  "sehirAdi": "GÜMÜŞHANE",
+  "ilceId": 9501,
+  "ilceAdi": "GÜMÜŞHANE"
+ },
+ {
+  "sehirId": 534,
+  "sehirAdi": "GÜMÜŞHANE",
+  "ilceId": 16746,
+  "ilceAdi": "KELKİT"
+ },
+ {
+  "sehirId": 534,
+  "sehirAdi": "GÜMÜŞHANE",
+  "ilceId": 9502,
+  "ilceAdi": "KÖSE"
+ },
+ {
+  "sehirId": 534,
+  "sehirAdi": "GÜMÜŞHANE",
+  "ilceId": 9503,
+  "ilceAdi": "KÜRTÜN"
+ },
+ {
+  "sehirId": 534,
+  "sehirAdi": "GÜMÜŞHANE",
+  "ilceId": 9504,
+  "ilceAdi": "ŞİRAN"
+ },
+ {
+  "sehirId": 534,
+  "sehirAdi": "GÜMÜŞHANE",
+  "ilceId": 9505,
+  "ilceAdi": "TORUL"
+ },
+ {
+  "sehirId": 535,
+  "sehirAdi": "HAKKARİ",
+  "ilceId": 9506,
+  "ilceAdi": "ÇUKURCA"
+ },
+ {
+  "sehirId": 535,
+  "sehirAdi": "HAKKARİ",
+  "ilceId": 20067,
+  "ilceAdi": "DERECİK"
+ },
+ {
+  "sehirId": 535,
+  "sehirAdi": "HAKKARİ",
+  "ilceId": 9507,
+  "ilceAdi": "HAKKARİ"
+ },
+ {
+  "sehirId": 535,
+  "sehirAdi": "HAKKARİ",
+  "ilceId": 9508,
+  "ilceAdi": "ŞEMDİNLİ"
+ },
+ {
+  "sehirId": 535,
+  "sehirAdi": "HAKKARİ",
+  "ilceId": 9509,
+  "ilceAdi": "YÜKSEKOVA"
+ },
+ {
+  "sehirId": 536,
+  "sehirAdi": "HATAY",
+  "ilceId": 9510,
+  "ilceAdi": "ALTINÖZÜ"
+ },
+ {
+  "sehirId": 536,
+  "sehirAdi": "HATAY",
+  "ilceId": 9515,
+  "ilceAdi": "ARSUZ"
+ },
+ {
+  "sehirId": 536,
+  "sehirAdi": "HATAY",
+  "ilceId": 9511,
+  "ilceAdi": "BELEN"
+ },
+ {
+  "sehirId": 536,
+  "sehirAdi": "HATAY",
+  "ilceId": 9512,
+  "ilceAdi": "DÖRTYOL"
+ },
+ {
+  "sehirId": 536,
+  "sehirAdi": "HATAY",
+  "ilceId": 9513,
+  "ilceAdi": "ERZİN"
+ },
+ {
+  "sehirId": 536,
+  "sehirAdi": "HATAY",
+  "ilceId": 9514,
+  "ilceAdi": "HASSA"
+ },
+ {
+  "sehirId": 536,
+  "sehirAdi": "HATAY",
+  "ilceId": 20089,
+  "ilceAdi": "HATAY"
+ },
+ {
+  "sehirId": 536,
+  "sehirAdi": "HATAY",
+  "ilceId": 9516,
+  "ilceAdi": "İSKENDERUN"
+ },
+ {
+  "sehirId": 536,
+  "sehirAdi": "HATAY",
+  "ilceId": 9517,
+  "ilceAdi": "KIRIKHAN"
+ },
+ {
+  "sehirId": 536,
+  "sehirAdi": "HATAY",
+  "ilceId": 9518,
+  "ilceAdi": "KUMLU"
+ },
+ {
+  "sehirId": 536,
+  "sehirAdi": "HATAY",
+  "ilceId": 17810,
+  "ilceAdi": "PAYAS"
+ },
+ {
+  "sehirId": 536,
+  "sehirAdi": "HATAY",
+  "ilceId": 9519,
+  "ilceAdi": "REYHANLI"
+ },
+ {
+  "sehirId": 536,
+  "sehirAdi": "HATAY",
+  "ilceId": 9520,
+  "ilceAdi": "SAMANDAĞ"
+ },
+ {
+  "sehirId": 536,
+  "sehirAdi": "HATAY",
+  "ilceId": 16730,
+  "ilceAdi": "YAYLADAĞI"
+ },
+ {
+  "sehirId": 537,
+  "sehirAdi": "IĞDIR",
+  "ilceId": 9521,
+  "ilceAdi": "ARALIK"
+ },
+ {
+  "sehirId": 537,
+  "sehirAdi": "IĞDIR",
+  "ilceId": 9522,
+  "ilceAdi": "IĞDIR"
+ },
+ {
+  "sehirId": 537,
+  "sehirAdi": "IĞDIR",
+  "ilceId": 9523,
+  "ilceAdi": "KARAKOYUNLU"
+ },
+ {
+  "sehirId": 537,
+  "sehirAdi": "IĞDIR",
+  "ilceId": 9524,
+  "ilceAdi": "TUZLUCA"
+ },
+ {
+  "sehirId": 538,
+  "sehirAdi": "ISPARTA",
+  "ilceId": 9525,
+  "ilceAdi": "AKSU (I)"
+ },
+ {
+  "sehirId": 538,
+  "sehirAdi": "ISPARTA",
+  "ilceId": 17891,
+  "ilceAdi": "ATABEY"
+ },
+ {
+  "sehirId": 538,
+  "sehirAdi": "ISPARTA",
+  "ilceId": 9526,
+  "ilceAdi": "EĞİRDİR"
+ },
+ {
+  "sehirId": 538,
+  "sehirAdi": "ISPARTA",
+  "ilceId": 9527,
+  "ilceAdi": "GELENDOST"
+ },
+ {
+  "sehirId": 538,
+  "sehirAdi": "ISPARTA",
+  "ilceId": 17892,
+  "ilceAdi": "GÖNEN"
+ },
+ {
+  "sehirId": 538,
+  "sehirAdi": "ISPARTA",
+  "ilceId": 9528,
+  "ilceAdi": "ISPARTA"
+ },
+ {
+  "sehirId": 538,
+  "sehirAdi": "ISPARTA",
+  "ilceId": 9529,
+  "ilceAdi": "KEÇİBORLU"
+ },
+ {
+  "sehirId": 538,
+  "sehirAdi": "ISPARTA",
+  "ilceId": 9530,
+  "ilceAdi": "ŞARKİ KARAAĞAÇ"
+ },
+ {
+  "sehirId": 538,
+  "sehirAdi": "ISPARTA",
+  "ilceId": 17816,
+  "ilceAdi": "SENİRKENT"
+ },
+ {
+  "sehirId": 538,
+  "sehirAdi": "ISPARTA",
+  "ilceId": 9531,
+  "ilceAdi": "SÜTCÜLER"
+ },
+ {
+  "sehirId": 538,
+  "sehirAdi": "ISPARTA",
+  "ilceId": 9532,
+  "ilceAdi": "ULUBORLU"
+ },
+ {
+  "sehirId": 538,
+  "sehirAdi": "ISPARTA",
+  "ilceId": 9533,
+  "ilceAdi": "YALVAÇ"
+ },
+ {
+  "sehirId": 538,
+  "sehirAdi": "ISPARTA",
+  "ilceId": 9534,
+  "ilceAdi": "YENİSAR BADEMLİ"
+ },
+ {
+  "sehirId": 539,
+  "sehirAdi": "İSTANBUL",
+  "ilceId": 9535,
+  "ilceAdi": "ARNAVUTKOY"
+ },
+ {
+  "sehirId": 539,
+  "sehirAdi": "İSTANBUL",
+  "ilceId": 17865,
+  "ilceAdi": "AVCILAR"
+ },
+ {
+  "sehirId": 539,
+  "sehirAdi": "İSTANBUL",
+  "ilceId": 17866,
+  "ilceAdi": "BAŞAKŞEHİR"
+ },
+ {
+  "sehirId": 539,
+  "sehirAdi": "İSTANBUL",
+  "ilceId": 9536,
+  "ilceAdi": "BEYLİKDÜZÜ"
+ },
+ {
+  "sehirId": 539,
+  "sehirAdi": "İSTANBUL",
+  "ilceId": 9537,
+  "ilceAdi": "BÜYÜKÇEKMECE"
+ },
+ {
+  "sehirId": 539,
+  "sehirAdi": "İSTANBUL",
+  "ilceId": 9538,
+  "ilceAdi": "ÇATALCA"
+ },
+ {
+  "sehirId": 539,
+  "sehirAdi": "İSTANBUL",
+  "ilceId": 9539,
+  "ilceAdi": "ÇEKMEKÖY"
+ },
+ {
+  "sehirId": 539,
+  "sehirAdi": "İSTANBUL",
+  "ilceId": 9540,
+  "ilceAdi": "ESENYURT"
+ },
+ {
+  "sehirId": 539,
+  "sehirAdi": "İSTANBUL",
+  "ilceId": 9541,
+  "ilceAdi": "İSTANBUL"
+ },
+ {
+  "sehirId": 539,
+  "sehirAdi": "İSTANBUL",
+  "ilceId": 9542,
+  "ilceAdi": "KARTAL"
+ },
+ {
+  "sehirId": 539,
+  "sehirAdi": "İSTANBUL",
+  "ilceId": 9543,
+  "ilceAdi": "KÜÇÜKÇEKMECE"
+ },
+ {
+  "sehirId": 539,
+  "sehirAdi": "İSTANBUL",
+  "ilceId": 9544,
+  "ilceAdi": "MALTEPE"
+ },
+ {
+  "sehirId": 539,
+  "sehirAdi": "İSTANBUL",
+  "ilceId": 9545,
+  "ilceAdi": "PENDİK"
+ },
+ {
+  "sehirId": 539,
+  "sehirAdi": "İSTANBUL",
+  "ilceId": 9546,
+  "ilceAdi": "SANCAKTEPE"
+ },
+ {
+  "sehirId": 539,
+  "sehirAdi": "İSTANBUL",
+  "ilceId": 9547,
+  "ilceAdi": "ŞİLE"
+ },
+ {
+  "sehirId": 539,
+  "sehirAdi": "İSTANBUL",
+  "ilceId": 9548,
+  "ilceAdi": "SİLİVRİ"
+ },
+ {
+  "sehirId": 539,
+  "sehirAdi": "İSTANBUL",
+  "ilceId": 9549,
+  "ilceAdi": "SULTANBEYLİ"
+ },
+ {
+  "sehirId": 539,
+  "sehirAdi": "İSTANBUL",
+  "ilceId": 9550,
+  "ilceAdi": "SULTANGAZİ"
+ },
+ {
+  "sehirId": 539,
+  "sehirAdi": "İSTANBUL",
+  "ilceId": 9551,
+  "ilceAdi": "TUZLA"
+ },
+ {
+  "sehirId": 540,
+  "sehirAdi": "İZMİR",
+  "ilceId": 9552,
+  "ilceAdi": "ALİAĞA"
+ },
+ {
+  "sehirId": 540,
+  "sehirAdi": "İZMİR",
+  "ilceId": 9553,
+  "ilceAdi": "BAYINDIR"
+ },
+ {
+  "sehirId": 540,
+  "sehirAdi": "İZMİR",
+  "ilceId": 9554,
+  "ilceAdi": "BERGAMA"
+ },
+ {
+  "sehirId": 540,
+  "sehirAdi": "İZMİR",
+  "ilceId": 9555,
+  "ilceAdi": "BEYDAĞ"
+ },
+ {
+  "sehirId": 540,
+  "sehirAdi": "İZMİR",
+  "ilceId": 9556,
+  "ilceAdi": "CEŞME"
+ },
+ {
+  "sehirId": 540,
+  "sehirAdi": "İZMİR",
+  "ilceId": 9557,
+  "ilceAdi": "DİKİLİ"
+ },
+ {
+  "sehirId": 540,
+  "sehirAdi": "İZMİR",
+  "ilceId": 9558,
+  "ilceAdi": "FOÇA"
+ },
+ {
+  "sehirId": 540,
+  "sehirAdi": "İZMİR",
+  "ilceId": 9559,
+  "ilceAdi": "GÜZELBAHÇE"
+ },
+ {
+  "sehirId": 540,
+  "sehirAdi": "İZMİR",
+  "ilceId": 9560,
+  "ilceAdi": "İZMİR"
+ },
+ {
+  "sehirId": 540,
+  "sehirAdi": "İZMİR",
+  "ilceId": 9561,
+  "ilceAdi": "KARABURUN"
+ },
+ {
+  "sehirId": 540,
+  "sehirAdi": "İZMİR",
+  "ilceId": 9562,
+  "ilceAdi": "KEMALPAŞA"
+ },
+ {
+  "sehirId": 540,
+  "sehirAdi": "İZMİR",
+  "ilceId": 9563,
+  "ilceAdi": "KINIK"
+ },
+ {
+  "sehirId": 540,
+  "sehirAdi": "İZMİR",
+  "ilceId": 9564,
+  "ilceAdi": "KİRAZ"
+ },
+ {
+  "sehirId": 540,
+  "sehirAdi": "İZMİR",
+  "ilceId": 17868,
+  "ilceAdi": "MENDERES"
+ },
+ {
+  "sehirId": 540,
+  "sehirAdi": "İZMİR",
+  "ilceId": 17869,
+  "ilceAdi": "MENEMEN"
+ },
+ {
+  "sehirId": 540,
+  "sehirAdi": "İZMİR",
+  "ilceId": 9565,
+  "ilceAdi": "ÖDEMİŞ"
+ },
+ {
+  "sehirId": 540,
+  "sehirAdi": "İZMİR",
+  "ilceId": 9566,
+  "ilceAdi": "SEFERIHİSAR"
+ },
+ {
+  "sehirId": 540,
+  "sehirAdi": "İZMİR",
+  "ilceId": 9567,
+  "ilceAdi": "SELÇUK"
+ },
+ {
+  "sehirId": 540,
+  "sehirAdi": "İZMİR",
+  "ilceId": 9568,
+  "ilceAdi": "TİRE"
+ },
+ {
+  "sehirId": 540,
+  "sehirAdi": "İZMİR",
+  "ilceId": 9569,
+  "ilceAdi": "TORBALI"
+ },
+ {
+  "sehirId": 540,
+  "sehirAdi": "İZMİR",
+  "ilceId": 9570,
+  "ilceAdi": "URLA"
+ },
+ {
+  "sehirId": 541,
+  "sehirAdi": "KAHRAMANMARAŞ",
+  "ilceId": 9571,
+  "ilceAdi": "AFŞİN"
+ },
+ {
+  "sehirId": 541,
+  "sehirAdi": "KAHRAMANMARAŞ",
+  "ilceId": 9572,
+  "ilceAdi": "ANDIRIN"
+ },
+ {
+  "sehirId": 541,
+  "sehirAdi": "KAHRAMANMARAŞ",
+  "ilceId": 9573,
+  "ilceAdi": "ÇAĞLAYANCERİT"
+ },
+ {
+  "sehirId": 541,
+  "sehirAdi": "KAHRAMANMARAŞ",
+  "ilceId": 9574,
+  "ilceAdi": "EKİNÖZÜ"
+ },
+ {
+  "sehirId": 541,
+  "sehirAdi": "KAHRAMANMARAŞ",
+  "ilceId": 9575,
+  "ilceAdi": "ELBİSTAN"
+ },
+ {
+  "sehirId": 541,
+  "sehirAdi": "KAHRAMANMARAŞ",
+  "ilceId": 9576,
+  "ilceAdi": "GÖKSUN"
+ },
+ {
+  "sehirId": 541,
+  "sehirAdi": "KAHRAMANMARAŞ",
+  "ilceId": 9577,
+  "ilceAdi": "KAHRAMANMARAŞ"
+ },
+ {
+  "sehirId": 541,
+  "sehirAdi": "KAHRAMANMARAŞ",
+  "ilceId": 9578,
+  "ilceAdi": "NURHAK"
+ },
+ {
+  "sehirId": 541,
+  "sehirAdi": "KAHRAMANMARAŞ",
+  "ilceId": 9579,
+  "ilceAdi": "PAZARCIK"
+ },
+ {
+  "sehirId": 541,
+  "sehirAdi": "KAHRAMANMARAŞ",
+  "ilceId": 17908,
+  "ilceAdi": "TÜRKOĞLU"
+ },
+ {
+  "sehirId": 542,
+  "sehirAdi": "KARABÜK",
+  "ilceId": 9580,
+  "ilceAdi": "EFLANİ"
+ },
+ {
+  "sehirId": 542,
+  "sehirAdi": "KARABÜK",
+  "ilceId": 17890,
+  "ilceAdi": "ESKİPAZAR"
+ },
+ {
+  "sehirId": 542,
+  "sehirAdi": "KARABÜK",
+  "ilceId": 9581,
+  "ilceAdi": "KARABÜK"
+ },
+ {
+  "sehirId": 542,
+  "sehirAdi": "KARABÜK",
+  "ilceId": 9582,
+  "ilceAdi": "OVACIK (K)"
+ },
+ {
+  "sehirId": 542,
+  "sehirAdi": "KARABÜK",
+  "ilceId": 9583,
+  "ilceAdi": "YENİCE (K)"
+ },
+ {
+  "sehirId": 543,
+  "sehirAdi": "KARAMAN",
+  "ilceId": 9584,
+  "ilceAdi": "AYRANCI"
+ },
+ {
+  "sehirId": 543,
+  "sehirAdi": "KARAMAN",
+  "ilceId": 9585,
+  "ilceAdi": "BAŞYAYLA"
+ },
+ {
+  "sehirId": 543,
+  "sehirAdi": "KARAMAN",
+  "ilceId": 9586,
+  "ilceAdi": "ERMENEK"
+ },
+ {
+  "sehirId": 543,
+  "sehirAdi": "KARAMAN",
+  "ilceId": 9587,
+  "ilceAdi": "KARAMAN"
+ },
+ {
+  "sehirId": 543,
+  "sehirAdi": "KARAMAN",
+  "ilceId": 9588,
+  "ilceAdi": "KAZIMKARABEKİR"
+ },
+ {
+  "sehirId": 543,
+  "sehirAdi": "KARAMAN",
+  "ilceId": 9589,
+  "ilceAdi": "SARIVELİLER"
+ },
+ {
+  "sehirId": 544,
+  "sehirAdi": "KARS",
+  "ilceId": 9590,
+  "ilceAdi": "AKYAKA"
+ },
+ {
+  "sehirId": 544,
+  "sehirAdi": "KARS",
+  "ilceId": 9591,
+  "ilceAdi": "ARPAÇAY"
+ },
+ {
+  "sehirId": 544,
+  "sehirAdi": "KARS",
+  "ilceId": 9592,
+  "ilceAdi": "DİGOR"
+ },
+ {
+  "sehirId": 544,
+  "sehirAdi": "KARS",
+  "ilceId": 9593,
+  "ilceAdi": "KAĞIZMAN"
+ },
+ {
+  "sehirId": 544,
+  "sehirAdi": "KARS",
+  "ilceId": 9594,
+  "ilceAdi": "KARS"
+ },
+ {
+  "sehirId": 544,
+  "sehirAdi": "KARS",
+  "ilceId": 9595,
+  "ilceAdi": "SARIKAMIŞ"
+ },
+ {
+  "sehirId": 544,
+  "sehirAdi": "KARS",
+  "ilceId": 9596,
+  "ilceAdi": "SELİM"
+ },
+ {
+  "sehirId": 544,
+  "sehirAdi": "KARS",
+  "ilceId": 17880,
+  "ilceAdi": "SUSUZ"
+ },
+ {
+  "sehirId": 545,
+  "sehirAdi": "KASTAMONU",
+  "ilceId": 9597,
+  "ilceAdi": "ABANA"
+ },
+ {
+  "sehirId": 545,
+  "sehirAdi": "KASTAMONU",
+  "ilceId": 9598,
+  "ilceAdi": "AĞLI"
+ },
+ {
+  "sehirId": 545,
+  "sehirAdi": "KASTAMONU",
+  "ilceId": 9599,
+  "ilceAdi": "ARAÇ"
+ },
+ {
+  "sehirId": 545,
+  "sehirAdi": "KASTAMONU",
+  "ilceId": 9600,
+  "ilceAdi": "AZDAVAY"
+ },
+ {
+  "sehirId": 545,
+  "sehirAdi": "KASTAMONU",
+  "ilceId": 9601,
+  "ilceAdi": "BOZKURT (K)"
+ },
+ {
+  "sehirId": 545,
+  "sehirAdi": "KASTAMONU",
+  "ilceId": 9602,
+  "ilceAdi": "ÇATALZEYTİN"
+ },
+ {
+  "sehirId": 545,
+  "sehirAdi": "KASTAMONU",
+  "ilceId": 9603,
+  "ilceAdi": "CİDE"
+ },
+ {
+  "sehirId": 545,
+  "sehirAdi": "KASTAMONU",
+  "ilceId": 9604,
+  "ilceAdi": "DADAY"
+ },
+ {
+  "sehirId": 545,
+  "sehirAdi": "KASTAMONU",
+  "ilceId": 17885,
+  "ilceAdi": "DEVREKANİ"
+ },
+ {
+  "sehirId": 545,
+  "sehirAdi": "KASTAMONU",
+  "ilceId": 9605,
+  "ilceAdi": "DOĞANYURT"
+ },
+ {
+  "sehirId": 545,
+  "sehirAdi": "KASTAMONU",
+  "ilceId": 9606,
+  "ilceAdi": "HANÖNÜ"
+ },
+ {
+  "sehirId": 545,
+  "sehirAdi": "KASTAMONU",
+  "ilceId": 9607,
+  "ilceAdi": "İHSANGAZİ"
+ },
+ {
+  "sehirId": 545,
+  "sehirAdi": "KASTAMONU",
+  "ilceId": 9608,
+  "ilceAdi": "İNEBOLU"
+ },
+ {
+  "sehirId": 545,
+  "sehirAdi": "KASTAMONU",
+  "ilceId": 9609,
+  "ilceAdi": "KASTAMONU"
+ },
+ {
+  "sehirId": 545,
+  "sehirAdi": "KASTAMONU",
+  "ilceId": 9610,
+  "ilceAdi": "KÜRE"
+ },
+ {
+  "sehirId": 545,
+  "sehirAdi": "KASTAMONU",
+  "ilceId": 9611,
+  "ilceAdi": "PINARBAŞI (K)"
+ },
+ {
+  "sehirId": 545,
+  "sehirAdi": "KASTAMONU",
+  "ilceId": 9612,
+  "ilceAdi": "ŞENPAZAR"
+ },
+ {
+  "sehirId": 545,
+  "sehirAdi": "KASTAMONU",
+  "ilceId": 17886,
+  "ilceAdi": "SEYDİLER"
+ },
+ {
+  "sehirId": 545,
+  "sehirAdi": "KASTAMONU",
+  "ilceId": 9613,
+  "ilceAdi": "TAŞKÖPRÜ"
+ },
+ {
+  "sehirId": 545,
+  "sehirAdi": "KASTAMONU",
+  "ilceId": 9614,
+  "ilceAdi": "TOSYA"
+ },
+ {
+  "sehirId": 546,
+  "sehirAdi": "KAYSERİ",
+  "ilceId": 9615,
+  "ilceAdi": "AKKIŞLA"
+ },
+ {
+  "sehirId": 546,
+  "sehirAdi": "KAYSERİ",
+  "ilceId": 9616,
+  "ilceAdi": "BÜNYAN"
+ },
+ {
+  "sehirId": 546,
+  "sehirAdi": "KAYSERİ",
+  "ilceId": 9617,
+  "ilceAdi": "DEVELİ"
+ },
+ {
+  "sehirId": 546,
+  "sehirAdi": "KAYSERİ",
+  "ilceId": 9618,
+  "ilceAdi": "FELAHİYE"
+ },
+ {
+  "sehirId": 546,
+  "sehirAdi": "KAYSERİ",
+  "ilceId": 9619,
+  "ilceAdi": "İNCESU"
+ },
+ {
+  "sehirId": 546,
+  "sehirAdi": "KAYSERİ",
+  "ilceId": 9620,
+  "ilceAdi": "KAYSERİ"
+ },
+ {
+  "sehirId": 546,
+  "sehirAdi": "KAYSERİ",
+  "ilceId": 9621,
+  "ilceAdi": "ÖZVATAN"
+ },
+ {
+  "sehirId": 546,
+  "sehirAdi": "KAYSERİ",
+  "ilceId": 9622,
+  "ilceAdi": "PINARBAŞI"
+ },
+ {
+  "sehirId": 546,
+  "sehirAdi": "KAYSERİ",
+  "ilceId": 9623,
+  "ilceAdi": "SARIOĞLAN"
+ },
+ {
+  "sehirId": 546,
+  "sehirAdi": "KAYSERİ",
+  "ilceId": 9624,
+  "ilceAdi": "SARIZ"
+ },
+ {
+  "sehirId": 546,
+  "sehirAdi": "KAYSERİ",
+  "ilceId": 9625,
+  "ilceAdi": "TOMARZA"
+ },
+ {
+  "sehirId": 546,
+  "sehirAdi": "KAYSERİ",
+  "ilceId": 9626,
+  "ilceAdi": "YAHYALI"
+ },
+ {
+  "sehirId": 546,
+  "sehirAdi": "KAYSERİ",
+  "ilceId": 9627,
+  "ilceAdi": "YEŞİLHİSAR"
+ },
+ {
+  "sehirId": 547,
+  "sehirAdi": "KİLİS",
+  "ilceId": 9628,
+  "ilceAdi": "ELBEYLİ"
+ },
+ {
+  "sehirId": 547,
+  "sehirAdi": "KİLİS",
+  "ilceId": 9629,
+  "ilceAdi": "KİLİS"
+ },
+ {
+  "sehirId": 547,
+  "sehirAdi": "KİLİS",
+  "ilceId": 9630,
+  "ilceAdi": "MUSABEYLİ"
+ },
+ {
+  "sehirId": 547,
+  "sehirAdi": "KİLİS",
+  "ilceId": 17907,
+  "ilceAdi": "POLATELİ"
+ },
+ {
+  "sehirId": 548,
+  "sehirAdi": "KIRIKKALE",
+  "ilceId": 9631,
+  "ilceAdi": "BALISEYH"
+ },
+ {
+  "sehirId": 548,
+  "sehirAdi": "KIRIKKALE",
+  "ilceId": 9632,
+  "ilceAdi": "CELEBI"
+ },
+ {
+  "sehirId": 548,
+  "sehirAdi": "KIRIKKALE",
+  "ilceId": 9633,
+  "ilceAdi": "DELICE"
+ },
+ {
+  "sehirId": 548,
+  "sehirAdi": "KIRIKKALE",
+  "ilceId": 9634,
+  "ilceAdi": "KARAKECILI"
+ },
+ {
+  "sehirId": 548,
+  "sehirAdi": "KIRIKKALE",
+  "ilceId": 17897,
+  "ilceAdi": "KESKİN"
+ },
+ {
+  "sehirId": 548,
+  "sehirAdi": "KIRIKKALE",
+  "ilceId": 9635,
+  "ilceAdi": "KIRIKKALE"
+ },
+ {
+  "sehirId": 548,
+  "sehirAdi": "KIRIKKALE",
+  "ilceId": 9636,
+  "ilceAdi": "SULAKYURT"
+ },
+ {
+  "sehirId": 549,
+  "sehirAdi": "KIRKLARELİ",
+  "ilceId": 17903,
+  "ilceAdi": "BABAESKİ"
+ },
+ {
+  "sehirId": 549,
+  "sehirAdi": "KIRKLARELİ",
+  "ilceId": 9637,
+  "ilceAdi": "DEMIRKOY"
+ },
+ {
+  "sehirId": 549,
+  "sehirAdi": "KIRKLARELİ",
+  "ilceId": 9638,
+  "ilceAdi": "KIRKLARELİ"
+ },
+ {
+  "sehirId": 549,
+  "sehirAdi": "KIRKLARELİ",
+  "ilceId": 9639,
+  "ilceAdi": "LULEBURGAZ"
+ },
+ {
+  "sehirId": 549,
+  "sehirAdi": "KIRKLARELİ",
+  "ilceId": 9640,
+  "ilceAdi": "PEHLIVANKOY"
+ },
+ {
+  "sehirId": 549,
+  "sehirAdi": "KIRKLARELİ",
+  "ilceId": 9641,
+  "ilceAdi": "PINARHISAR"
+ },
+ {
+  "sehirId": 549,
+  "sehirAdi": "KIRKLARELİ",
+  "ilceId": 9642,
+  "ilceAdi": "VIZE"
+ },
+ {
+  "sehirId": 550,
+  "sehirAdi": "KIRŞEHİR",
+  "ilceId": 20039,
+  "ilceAdi": "AKÇAKENT"
+ },
+ {
+  "sehirId": 550,
+  "sehirAdi": "KIRŞEHİR",
+  "ilceId": 9643,
+  "ilceAdi": "AKPINAR"
+ },
+ {
+  "sehirId": 550,
+  "sehirAdi": "KIRŞEHİR",
+  "ilceId": 9644,
+  "ilceAdi": "CICEKDAGI"
+ },
+ {
+  "sehirId": 550,
+  "sehirAdi": "KIRŞEHİR",
+  "ilceId": 9645,
+  "ilceAdi": "KAMAN"
+ },
+ {
+  "sehirId": 550,
+  "sehirAdi": "KIRŞEHİR",
+  "ilceId": 9646,
+  "ilceAdi": "KIRŞEHİR"
+ },
+ {
+  "sehirId": 550,
+  "sehirAdi": "KIRŞEHİR",
+  "ilceId": 9647,
+  "ilceAdi": "MUCUR"
+ },
+ {
+  "sehirId": 551,
+  "sehirAdi": "KOCAELİ",
+  "ilceId": 9648,
+  "ilceAdi": "ÇAYIROVA"
+ },
+ {
+  "sehirId": 551,
+  "sehirAdi": "KOCAELİ",
+  "ilceId": 9649,
+  "ilceAdi": "DARICA"
+ },
+ {
+  "sehirId": 551,
+  "sehirAdi": "KOCAELİ",
+  "ilceId": 9650,
+  "ilceAdi": "DİLOVASI"
+ },
+ {
+  "sehirId": 551,
+  "sehirAdi": "KOCAELİ",
+  "ilceId": 9651,
+  "ilceAdi": "GEBZE"
+ },
+ {
+  "sehirId": 551,
+  "sehirAdi": "KOCAELİ",
+  "ilceId": 9652,
+  "ilceAdi": "KANDIRA"
+ },
+ {
+  "sehirId": 551,
+  "sehirAdi": "KOCAELİ",
+  "ilceId": 9653,
+  "ilceAdi": "KARAMÜRSEL"
+ },
+ {
+  "sehirId": 551,
+  "sehirAdi": "KOCAELİ",
+  "ilceId": 17902,
+  "ilceAdi": "KARTEPE"
+ },
+ {
+  "sehirId": 551,
+  "sehirAdi": "KOCAELİ",
+  "ilceId": 9654,
+  "ilceAdi": "KOCAELİ"
+ },
+ {
+  "sehirId": 551,
+  "sehirAdi": "KOCAELİ",
+  "ilceId": 9655,
+  "ilceAdi": "KÖRFEZ"
+ },
+ {
+  "sehirId": 552,
+  "sehirAdi": "KONYA",
+  "ilceId": 9656,
+  "ilceAdi": "AHIRLI"
+ },
+ {
+  "sehirId": 552,
+  "sehirAdi": "KONYA",
+  "ilceId": 9657,
+  "ilceAdi": "AKÖREN"
+ },
+ {
+  "sehirId": 552,
+  "sehirAdi": "KONYA",
+  "ilceId": 9658,
+  "ilceAdi": "AKŞEHİR"
+ },
+ {
+  "sehirId": 552,
+  "sehirAdi": "KONYA",
+  "ilceId": 9659,
+  "ilceAdi": "ALTINEKİN"
+ },
+ {
+  "sehirId": 552,
+  "sehirAdi": "KONYA",
+  "ilceId": 9660,
+  "ilceAdi": "BEYŞEHİR"
+ },
+ {
+  "sehirId": 552,
+  "sehirAdi": "KONYA",
+  "ilceId": 9661,
+  "ilceAdi": "BOZKIR"
+ },
+ {
+  "sehirId": 552,
+  "sehirAdi": "KONYA",
+  "ilceId": 9662,
+  "ilceAdi": "ÇELTİK"
+ },
+ {
+  "sehirId": 552,
+  "sehirAdi": "KONYA",
+  "ilceId": 9663,
+  "ilceAdi": "CİHANBEYLİ"
+ },
+ {
+  "sehirId": 552,
+  "sehirAdi": "KONYA",
+  "ilceId": 9664,
+  "ilceAdi": "ÇUMRA"
+ },
+ {
+  "sehirId": 552,
+  "sehirAdi": "KONYA",
+  "ilceId": 9665,
+  "ilceAdi": "DERBENT"
+ },
+ {
+  "sehirId": 552,
+  "sehirAdi": "KONYA",
+  "ilceId": 9666,
+  "ilceAdi": "DEREBUCAK"
+ },
+ {
+  "sehirId": 552,
+  "sehirAdi": "KONYA",
+  "ilceId": 9667,
+  "ilceAdi": "DOĞANHİSAR"
+ },
+ {
+  "sehirId": 552,
+  "sehirAdi": "KONYA",
+  "ilceId": 9668,
+  "ilceAdi": "EMİRGAZİ"
+ },
+ {
+  "sehirId": 552,
+  "sehirAdi": "KONYA",
+  "ilceId": 9669,
+  "ilceAdi": "EREĞLİ"
+ },
+ {
+  "sehirId": 552,
+  "sehirAdi": "KONYA",
+  "ilceId": 9670,
+  "ilceAdi": "GÜNEYSINIR"
+ },
+ {
+  "sehirId": 552,
+  "sehirAdi": "KONYA",
+  "ilceId": 16704,
+  "ilceAdi": "HADİM"
+ },
+ {
+  "sehirId": 552,
+  "sehirAdi": "KONYA",
+  "ilceId": 9671,
+  "ilceAdi": "HALKAPINAR"
+ },
+ {
+  "sehirId": 552,
+  "sehirAdi": "KONYA",
+  "ilceId": 9672,
+  "ilceAdi": "HÜYÜK"
+ },
+ {
+  "sehirId": 552,
+  "sehirAdi": "KONYA",
+  "ilceId": 9673,
+  "ilceAdi": "ILGIN"
+ },
+ {
+  "sehirId": 552,
+  "sehirAdi": "KONYA",
+  "ilceId": 9674,
+  "ilceAdi": "KADINHANI"
+ },
+ {
+  "sehirId": 552,
+  "sehirAdi": "KONYA",
+  "ilceId": 9675,
+  "ilceAdi": "KARAPINAR"
+ },
+ {
+  "sehirId": 552,
+  "sehirAdi": "KONYA",
+  "ilceId": 17872,
+  "ilceAdi": "KARATAY"
+ },
+ {
+  "sehirId": 552,
+  "sehirAdi": "KONYA",
+  "ilceId": 9676,
+  "ilceAdi": "KONYA"
+ },
+ {
+  "sehirId": 552,
+  "sehirAdi": "KONYA",
+  "ilceId": 9677,
+  "ilceAdi": "KULU"
+ },
+ {
+  "sehirId": 552,
+  "sehirAdi": "KONYA",
+  "ilceId": 17870,
+  "ilceAdi": "MERAM"
+ },
+ {
+  "sehirId": 552,
+  "sehirAdi": "KONYA",
+  "ilceId": 17874,
+  "ilceAdi": "SARAYÖNÜ"
+ },
+ {
+  "sehirId": 552,
+  "sehirAdi": "KONYA",
+  "ilceId": 17871,
+  "ilceAdi": "SELÇUKLU"
+ },
+ {
+  "sehirId": 552,
+  "sehirAdi": "KONYA",
+  "ilceId": 9678,
+  "ilceAdi": "SEYDİŞEHİR"
+ },
+ {
+  "sehirId": 552,
+  "sehirAdi": "KONYA",
+  "ilceId": 17873,
+  "ilceAdi": "TAŞKENT"
+ },
+ {
+  "sehirId": 552,
+  "sehirAdi": "KONYA",
+  "ilceId": 9679,
+  "ilceAdi": "TUZLUKÇU"
+ },
+ {
+  "sehirId": 552,
+  "sehirAdi": "KONYA",
+  "ilceId": 9680,
+  "ilceAdi": "YALIHÜYÜK"
+ },
+ {
+  "sehirId": 552,
+  "sehirAdi": "KONYA",
+  "ilceId": 9681,
+  "ilceAdi": "YUNAK"
+ },
+ {
+  "sehirId": 553,
+  "sehirAdi": "KÜTAHYA",
+  "ilceId": 9682,
+  "ilceAdi": "ALTINTAŞ"
+ },
+ {
+  "sehirId": 553,
+  "sehirAdi": "KÜTAHYA",
+  "ilceId": 9683,
+  "ilceAdi": "ASLANAPA"
+ },
+ {
+  "sehirId": 553,
+  "sehirAdi": "KÜTAHYA",
+  "ilceId": 9684,
+  "ilceAdi": "ÇAVDARHİSAR"
+ },
+ {
+  "sehirId": 553,
+  "sehirAdi": "KÜTAHYA",
+  "ilceId": 9685,
+  "ilceAdi": "DOMANİÇ"
+ },
+ {
+  "sehirId": 553,
+  "sehirAdi": "KÜTAHYA",
+  "ilceId": 17906,
+  "ilceAdi": "DUMLUPINAR"
+ },
+ {
+  "sehirId": 553,
+  "sehirAdi": "KÜTAHYA",
+  "ilceId": 9686,
+  "ilceAdi": "EMET"
+ },
+ {
+  "sehirId": 553,
+  "sehirAdi": "KÜTAHYA",
+  "ilceId": 9687,
+  "ilceAdi": "GEDİZ"
+ },
+ {
+  "sehirId": 553,
+  "sehirAdi": "KÜTAHYA",
+  "ilceId": 9688,
+  "ilceAdi": "HİSARCIK"
+ },
+ {
+  "sehirId": 553,
+  "sehirAdi": "KÜTAHYA",
+  "ilceId": 9689,
+  "ilceAdi": "KÜTAHYA"
+ },
+ {
+  "sehirId": 553,
+  "sehirAdi": "KÜTAHYA",
+  "ilceId": 9690,
+  "ilceAdi": "PAZARLAR"
+ },
+ {
+  "sehirId": 553,
+  "sehirAdi": "KÜTAHYA",
+  "ilceId": 9691,
+  "ilceAdi": "ŞAPHANE"
+ },
+ {
+  "sehirId": 553,
+  "sehirAdi": "KÜTAHYA",
+  "ilceId": 9692,
+  "ilceAdi": "SİMAV"
+ },
+ {
+  "sehirId": 553,
+  "sehirAdi": "KÜTAHYA",
+  "ilceId": 9693,
+  "ilceAdi": "TAVŞANLI"
+ },
+ {
+  "sehirId": 554,
+  "sehirAdi": "MALATYA",
+  "ilceId": 9694,
+  "ilceAdi": "AKÇADAĞ"
+ },
+ {
+  "sehirId": 554,
+  "sehirAdi": "MALATYA",
+  "ilceId": 9695,
+  "ilceAdi": "ARAPGİR"
+ },
+ {
+  "sehirId": 554,
+  "sehirAdi": "MALATYA",
+  "ilceId": 9696,
+  "ilceAdi": "ARGUVAN"
+ },
+ {
+  "sehirId": 554,
+  "sehirAdi": "MALATYA",
+  "ilceId": 9697,
+  "ilceAdi": "DARENDE"
+ },
+ {
+  "sehirId": 554,
+  "sehirAdi": "MALATYA",
+  "ilceId": 9698,
+  "ilceAdi": "DOĞANŞEHİR"
+ },
+ {
+  "sehirId": 554,
+  "sehirAdi": "MALATYA",
+  "ilceId": 9699,
+  "ilceAdi": "DOĞANYOL"
+ },
+ {
+  "sehirId": 554,
+  "sehirAdi": "MALATYA",
+  "ilceId": 9700,
+  "ilceAdi": "HEKİMHAN"
+ },
+ {
+  "sehirId": 554,
+  "sehirAdi": "MALATYA",
+  "ilceId": 9701,
+  "ilceAdi": "KALE (M)"
+ },
+ {
+  "sehirId": 554,
+  "sehirAdi": "MALATYA",
+  "ilceId": 9702,
+  "ilceAdi": "KULUNCAK"
+ },
+ {
+  "sehirId": 554,
+  "sehirAdi": "MALATYA",
+  "ilceId": 9703,
+  "ilceAdi": "MALATYA"
+ },
+ {
+  "sehirId": 554,
+  "sehirAdi": "MALATYA",
+  "ilceId": 9704,
+  "ilceAdi": "PÜTÜRGE"
+ },
+ {
+  "sehirId": 554,
+  "sehirAdi": "MALATYA",
+  "ilceId": 9705,
+  "ilceAdi": "YAZIHAN"
+ },
+ {
+  "sehirId": 554,
+  "sehirAdi": "MALATYA",
+  "ilceId": 9706,
+  "ilceAdi": "YEŞİLYURT"
+ },
+ {
+  "sehirId": 555,
+  "sehirAdi": "MANİSA",
+  "ilceId": 9707,
+  "ilceAdi": "AHMETLİ"
+ },
+ {
+  "sehirId": 555,
+  "sehirAdi": "MANİSA",
+  "ilceId": 9708,
+  "ilceAdi": "AKHİSAR"
+ },
+ {
+  "sehirId": 555,
+  "sehirAdi": "MANİSA",
+  "ilceId": 9709,
+  "ilceAdi": "ALAŞEHİR"
+ },
+ {
+  "sehirId": 555,
+  "sehirAdi": "MANİSA",
+  "ilceId": 9710,
+  "ilceAdi": "DEMİRCİ"
+ },
+ {
+  "sehirId": 555,
+  "sehirAdi": "MANİSA",
+  "ilceId": 9711,
+  "ilceAdi": "GÖLMARMARA"
+ },
+ {
+  "sehirId": 555,
+  "sehirAdi": "MANİSA",
+  "ilceId": 9712,
+  "ilceAdi": "GÖRDES"
+ },
+ {
+  "sehirId": 555,
+  "sehirAdi": "MANİSA",
+  "ilceId": 9713,
+  "ilceAdi": "KIRKAĞAÇ"
+ },
+ {
+  "sehirId": 555,
+  "sehirAdi": "MANİSA",
+  "ilceId": 9714,
+  "ilceAdi": "KÖPRÜBAŞI"
+ },
+ {
+  "sehirId": 555,
+  "sehirAdi": "MANİSA",
+  "ilceId": 9715,
+  "ilceAdi": "KULA"
+ },
+ {
+  "sehirId": 555,
+  "sehirAdi": "MANİSA",
+  "ilceId": 9716,
+  "ilceAdi": "MANİSA"
+ },
+ {
+  "sehirId": 555,
+  "sehirAdi": "MANİSA",
+  "ilceId": 9717,
+  "ilceAdi": "SALİHLİ"
+ },
+ {
+  "sehirId": 555,
+  "sehirAdi": "MANİSA",
+  "ilceId": 9718,
+  "ilceAdi": "SARIGÖL"
+ },
+ {
+  "sehirId": 555,
+  "sehirAdi": "MANİSA",
+  "ilceId": 9719,
+  "ilceAdi": "SARUHANLI"
+ },
+ {
+  "sehirId": 555,
+  "sehirAdi": "MANİSA",
+  "ilceId": 9720,
+  "ilceAdi": "SELENDİ"
+ },
+ {
+  "sehirId": 555,
+  "sehirAdi": "MANİSA",
+  "ilceId": 9721,
+  "ilceAdi": "SOMA"
+ },
+ {
+  "sehirId": 555,
+  "sehirAdi": "MANİSA",
+  "ilceId": 9722,
+  "ilceAdi": "TURGUTLU"
+ },
+ {
+  "sehirId": 556,
+  "sehirAdi": "MARDİN",
+  "ilceId": 9723,
+  "ilceAdi": "DARGECİT"
+ },
+ {
+  "sehirId": 556,
+  "sehirAdi": "MARDİN",
+  "ilceId": 9724,
+  "ilceAdi": "DERİK"
+ },
+ {
+  "sehirId": 556,
+  "sehirAdi": "MARDİN",
+  "ilceId": 9725,
+  "ilceAdi": "KIZILTEPE"
+ },
+ {
+  "sehirId": 556,
+  "sehirAdi": "MARDİN",
+  "ilceId": 9726,
+  "ilceAdi": "MARDİN"
+ },
+ {
+  "sehirId": 556,
+  "sehirAdi": "MARDİN",
+  "ilceId": 9727,
+  "ilceAdi": "MAZIDAĞI"
+ },
+ {
+  "sehirId": 556,
+  "sehirAdi": "MARDİN",
+  "ilceId": 9728,
+  "ilceAdi": "MİDYAT"
+ },
+ {
+  "sehirId": 556,
+  "sehirAdi": "MARDİN",
+  "ilceId": 9729,
+  "ilceAdi": "NUSAYBİN"
+ },
+ {
+  "sehirId": 556,
+  "sehirAdi": "MARDİN",
+  "ilceId": 9730,
+  "ilceAdi": "ÖMERLİ"
+ },
+ {
+  "sehirId": 556,
+  "sehirAdi": "MARDİN",
+  "ilceId": 17901,
+  "ilceAdi": "SAVUR"
+ },
+ {
+  "sehirId": 557,
+  "sehirAdi": "MERSİN",
+  "ilceId": 9731,
+  "ilceAdi": "ANAMUR"
+ },
+ {
+  "sehirId": 557,
+  "sehirAdi": "MERSİN",
+  "ilceId": 9732,
+  "ilceAdi": "AYDINCIK"
+ },
+ {
+  "sehirId": 557,
+  "sehirAdi": "MERSİN",
+  "ilceId": 9733,
+  "ilceAdi": "BOZYAZI"
+ },
+ {
+  "sehirId": 557,
+  "sehirAdi": "MERSİN",
+  "ilceId": 9734,
+  "ilceAdi": "ÇAMLIYAYLA"
+ },
+ {
+  "sehirId": 557,
+  "sehirAdi": "MERSİN",
+  "ilceId": 9735,
+  "ilceAdi": "ERDEMLİ"
+ },
+ {
+  "sehirId": 557,
+  "sehirAdi": "MERSİN",
+  "ilceId": 9736,
+  "ilceAdi": "GÜLNAR"
+ },
+ {
+  "sehirId": 557,
+  "sehirAdi": "MERSİN",
+  "ilceId": 9737,
+  "ilceAdi": "MERSİN"
+ },
+ {
+  "sehirId": 557,
+  "sehirAdi": "MERSİN",
+  "ilceId": 9738,
+  "ilceAdi": "MUT"
+ },
+ {
+  "sehirId": 557,
+  "sehirAdi": "MERSİN",
+  "ilceId": 9739,
+  "ilceAdi": "SİLİFKE"
+ },
+ {
+  "sehirId": 557,
+  "sehirAdi": "MERSİN",
+  "ilceId": 9740,
+  "ilceAdi": "TARSUS"
+ },
+ {
+  "sehirId": 558,
+  "sehirAdi": "MUĞLA",
+  "ilceId": 9741,
+  "ilceAdi": "BODRUM"
+ },
+ {
+  "sehirId": 558,
+  "sehirAdi": "MUĞLA",
+  "ilceId": 9742,
+  "ilceAdi": "DALAMAN"
+ },
+ {
+  "sehirId": 558,
+  "sehirAdi": "MUĞLA",
+  "ilceId": 9743,
+  "ilceAdi": "DATÇA"
+ },
+ {
+  "sehirId": 558,
+  "sehirAdi": "MUĞLA",
+  "ilceId": 9744,
+  "ilceAdi": "FETHİYE"
+ },
+ {
+  "sehirId": 558,
+  "sehirAdi": "MUĞLA",
+  "ilceId": 9745,
+  "ilceAdi": "KÖYCEĞİZ"
+ },
+ {
+  "sehirId": 558,
+  "sehirAdi": "MUĞLA",
+  "ilceId": 17883,
+  "ilceAdi": "MARMARİS"
+ },
+ {
+  "sehirId": 558,
+  "sehirAdi": "MUĞLA",
+  "ilceId": 9746,
+  "ilceAdi": "MİLAS"
+ },
+ {
+  "sehirId": 558,
+  "sehirAdi": "MUĞLA",
+  "ilceId": 9747,
+  "ilceAdi": "MUĞLA"
+ },
+ {
+  "sehirId": 558,
+  "sehirAdi": "MUĞLA",
+  "ilceId": 9748,
+  "ilceAdi": "ORTACA"
+ },
+ {
+  "sehirId": 558,
+  "sehirAdi": "MUĞLA",
+  "ilceId": 17884,
+  "ilceAdi": "SEYDİKEMER"
+ },
+ {
+  "sehirId": 558,
+  "sehirAdi": "MUĞLA",
+  "ilceId": 9749,
+  "ilceAdi": "ULA"
+ },
+ {
+  "sehirId": 558,
+  "sehirAdi": "MUĞLA",
+  "ilceId": 9750,
+  "ilceAdi": "YATAĞAN"
+ },
+ {
+  "sehirId": 559,
+  "sehirAdi": "MUŞ",
+  "ilceId": 9751,
+  "ilceAdi": "BULANIK"
+ },
+ {
+  "sehirId": 559,
+  "sehirAdi": "MUŞ",
+  "ilceId": 9752,
+  "ilceAdi": "HASKÖY"
+ },
+ {
+  "sehirId": 559,
+  "sehirAdi": "MUŞ",
+  "ilceId": 9753,
+  "ilceAdi": "KORKUT"
+ },
+ {
+  "sehirId": 559,
+  "sehirAdi": "MUŞ",
+  "ilceId": 9754,
+  "ilceAdi": "MALAZGİRT"
+ },
+ {
+  "sehirId": 559,
+  "sehirAdi": "MUŞ",
+  "ilceId": 9755,
+  "ilceAdi": "MUŞ"
+ },
+ {
+  "sehirId": 559,
+  "sehirAdi": "MUŞ",
+  "ilceId": 9756,
+  "ilceAdi": "VARTO"
+ },
+ {
+  "sehirId": 560,
+  "sehirAdi": "NEVŞEHİR",
+  "ilceId": 9757,
+  "ilceAdi": "ACIGÖL"
+ },
+ {
+  "sehirId": 560,
+  "sehirAdi": "NEVŞEHİR",
+  "ilceId": 17878,
+  "ilceAdi": "AVANOS"
+ },
+ {
+  "sehirId": 560,
+  "sehirAdi": "NEVŞEHİR",
+  "ilceId": 9758,
+  "ilceAdi": "HACIBEKTAŞ"
+ },
+ {
+  "sehirId": 560,
+  "sehirAdi": "NEVŞEHİR",
+  "ilceId": 9759,
+  "ilceAdi": "KOZAKLI"
+ },
+ {
+  "sehirId": 560,
+  "sehirAdi": "NEVŞEHİR",
+  "ilceId": 9760,
+  "ilceAdi": "NEVŞEHİR"
+ },
+ {
+  "sehirId": 560,
+  "sehirAdi": "NEVŞEHİR",
+  "ilceId": 9761,
+  "ilceAdi": "ÜRGÜP"
+ },
+ {
+  "sehirId": 561,
+  "sehirAdi": "NİĞDE",
+  "ilceId": 9762,
+  "ilceAdi": "ALTUNHİSAR"
+ },
+ {
+  "sehirId": 561,
+  "sehirAdi": "NİĞDE",
+  "ilceId": 9763,
+  "ilceAdi": "BOR"
+ },
+ {
+  "sehirId": 561,
+  "sehirAdi": "NİĞDE",
+  "ilceId": 9764,
+  "ilceAdi": "ÇAMARDI"
+ },
+ {
+  "sehirId": 561,
+  "sehirAdi": "NİĞDE",
+  "ilceId": 9765,
+  "ilceAdi": "ÇİFTLİK"
+ },
+ {
+  "sehirId": 561,
+  "sehirAdi": "NİĞDE",
+  "ilceId": 9766,
+  "ilceAdi": "NİĞDE"
+ },
+ {
+  "sehirId": 561,
+  "sehirAdi": "NİĞDE",
+  "ilceId": 9767,
+  "ilceAdi": "ULUKIŞLA"
+ },
+ {
+  "sehirId": 562,
+  "sehirAdi": "ORDU",
+  "ilceId": 9768,
+  "ilceAdi": "AKKUŞ"
+ },
+ {
+  "sehirId": 562,
+  "sehirAdi": "ORDU",
+  "ilceId": 9769,
+  "ilceAdi": "AYBASTI"
+ },
+ {
+  "sehirId": 562,
+  "sehirAdi": "ORDU",
+  "ilceId": 9770,
+  "ilceAdi": "ÇAMAŞ"
+ },
+ {
+  "sehirId": 562,
+  "sehirAdi": "ORDU",
+  "ilceId": 9771,
+  "ilceAdi": "ÇATALPINAR"
+ },
+ {
+  "sehirId": 562,
+  "sehirAdi": "ORDU",
+  "ilceId": 9772,
+  "ilceAdi": "ÇAYBAŞI"
+ },
+ {
+  "sehirId": 562,
+  "sehirAdi": "ORDU",
+  "ilceId": 9773,
+  "ilceAdi": "FATSA"
+ },
+ {
+  "sehirId": 562,
+  "sehirAdi": "ORDU",
+  "ilceId": 9774,
+  "ilceAdi": "GÖLKÖY"
+ },
+ {
+  "sehirId": 562,
+  "sehirAdi": "ORDU",
+  "ilceId": 9775,
+  "ilceAdi": "GÜLYALI"
+ },
+ {
+  "sehirId": 562,
+  "sehirAdi": "ORDU",
+  "ilceId": 9776,
+  "ilceAdi": "GÜRGENTEPE"
+ },
+ {
+  "sehirId": 562,
+  "sehirAdi": "ORDU",
+  "ilceId": 9777,
+  "ilceAdi": "İKİZCE"
+ },
+ {
+  "sehirId": 562,
+  "sehirAdi": "ORDU",
+  "ilceId": 9778,
+  "ilceAdi": "KABATAŞ"
+ },
+ {
+  "sehirId": 562,
+  "sehirAdi": "ORDU",
+  "ilceId": 9779,
+  "ilceAdi": "KORGAN"
+ },
+ {
+  "sehirId": 562,
+  "sehirAdi": "ORDU",
+  "ilceId": 9780,
+  "ilceAdi": "KUMRU"
+ },
+ {
+  "sehirId": 562,
+  "sehirAdi": "ORDU",
+  "ilceId": 9781,
+  "ilceAdi": "MESUDİYE"
+ },
+ {
+  "sehirId": 562,
+  "sehirAdi": "ORDU",
+  "ilceId": 9782,
+  "ilceAdi": "ORDU"
+ },
+ {
+  "sehirId": 562,
+  "sehirAdi": "ORDU",
+  "ilceId": 9783,
+  "ilceAdi": "ÜNYE"
+ },
+ {
+  "sehirId": 563,
+  "sehirAdi": "OSMANİYE",
+  "ilceId": 9784,
+  "ilceAdi": "BAHÇE"
+ },
+ {
+  "sehirId": 563,
+  "sehirAdi": "OSMANİYE",
+  "ilceId": 9785,
+  "ilceAdi": "DÜZİÇİ"
+ },
+ {
+  "sehirId": 563,
+  "sehirAdi": "OSMANİYE",
+  "ilceId": 9786,
+  "ilceAdi": "HASANBEYLİ"
+ },
+ {
+  "sehirId": 563,
+  "sehirAdi": "OSMANİYE",
+  "ilceId": 9787,
+  "ilceAdi": "KADİRLİ"
+ },
+ {
+  "sehirId": 563,
+  "sehirAdi": "OSMANİYE",
+  "ilceId": 9788,
+  "ilceAdi": "OSMANİYE"
+ },
+ {
+  "sehirId": 563,
+  "sehirAdi": "OSMANİYE",
+  "ilceId": 9789,
+  "ilceAdi": "SUMBAS"
+ },
+ {
+  "sehirId": 563,
+  "sehirAdi": "OSMANİYE",
+  "ilceId": 9790,
+  "ilceAdi": "TOPRAKKALE"
+ },
+ {
+  "sehirId": 564,
+  "sehirAdi": "RİZE",
+  "ilceId": 9791,
+  "ilceAdi": "ARDEŞEN"
+ },
+ {
+  "sehirId": 564,
+  "sehirAdi": "RİZE",
+  "ilceId": 9792,
+  "ilceAdi": "ÇAMLIHEMŞİN"
+ },
+ {
+  "sehirId": 564,
+  "sehirAdi": "RİZE",
+  "ilceId": 9793,
+  "ilceAdi": "ÇAYELİ"
+ },
+ {
+  "sehirId": 564,
+  "sehirAdi": "RİZE",
+  "ilceId": 9794,
+  "ilceAdi": "FINDIKLI"
+ },
+ {
+  "sehirId": 564,
+  "sehirAdi": "RİZE",
+  "ilceId": 9795,
+  "ilceAdi": "HEMŞİN"
+ },
+ {
+  "sehirId": 564,
+  "sehirAdi": "RİZE",
+  "ilceId": 9796,
+  "ilceAdi": "İKİZDERE"
+ },
+ {
+  "sehirId": 564,
+  "sehirAdi": "RİZE",
+  "ilceId": 9797,
+  "ilceAdi": "İYİDERE"
+ },
+ {
+  "sehirId": 564,
+  "sehirAdi": "RİZE",
+  "ilceId": 9798,
+  "ilceAdi": "PAZAR"
+ },
+ {
+  "sehirId": 564,
+  "sehirAdi": "RİZE",
+  "ilceId": 9799,
+  "ilceAdi": "RİZE"
+ },
+ {
+  "sehirId": 565,
+  "sehirAdi": "SAKARYA",
+  "ilceId": 9800,
+  "ilceAdi": "AKYAZI"
+ },
+ {
+  "sehirId": 565,
+  "sehirAdi": "SAKARYA",
+  "ilceId": 9801,
+  "ilceAdi": "GEYVE"
+ },
+ {
+  "sehirId": 565,
+  "sehirAdi": "SAKARYA",
+  "ilceId": 9802,
+  "ilceAdi": "HENDEK"
+ },
+ {
+  "sehirId": 565,
+  "sehirAdi": "SAKARYA",
+  "ilceId": 9803,
+  "ilceAdi": "KARASU"
+ },
+ {
+  "sehirId": 565,
+  "sehirAdi": "SAKARYA",
+  "ilceId": 9804,
+  "ilceAdi": "KAYNARCA"
+ },
+ {
+  "sehirId": 565,
+  "sehirAdi": "SAKARYA",
+  "ilceId": 9805,
+  "ilceAdi": "KOCAALİ"
+ },
+ {
+  "sehirId": 565,
+  "sehirAdi": "SAKARYA",
+  "ilceId": 9806,
+  "ilceAdi": "PAMUKOVA"
+ },
+ {
+  "sehirId": 565,
+  "sehirAdi": "SAKARYA",
+  "ilceId": 9807,
+  "ilceAdi": "SAKARYA"
+ },
+ {
+  "sehirId": 565,
+  "sehirAdi": "SAKARYA",
+  "ilceId": 9808,
+  "ilceAdi": "TARAKLI"
+ },
+ {
+  "sehirId": 566,
+  "sehirAdi": "SAMSUN",
+  "ilceId": 9809,
+  "ilceAdi": "19 MAYIS"
+ },
+ {
+  "sehirId": 566,
+  "sehirAdi": "SAMSUN",
+  "ilceId": 9810,
+  "ilceAdi": "ALAÇAM"
+ },
+ {
+  "sehirId": 566,
+  "sehirAdi": "SAMSUN",
+  "ilceId": 9811,
+  "ilceAdi": "ASARCIK"
+ },
+ {
+  "sehirId": 566,
+  "sehirAdi": "SAMSUN",
+  "ilceId": 17911,
+  "ilceAdi": "ATAKUM"
+ },
+ {
+  "sehirId": 566,
+  "sehirAdi": "SAMSUN",
+  "ilceId": 9812,
+  "ilceAdi": "AYVACIK (S)"
+ },
+ {
+  "sehirId": 566,
+  "sehirAdi": "SAMSUN",
+  "ilceId": 9813,
+  "ilceAdi": "BAFRA"
+ },
+ {
+  "sehirId": 566,
+  "sehirAdi": "SAMSUN",
+  "ilceId": 9814,
+  "ilceAdi": "ÇARŞAMBA"
+ },
+ {
+  "sehirId": 566,
+  "sehirAdi": "SAMSUN",
+  "ilceId": 9815,
+  "ilceAdi": "HAVZA"
+ },
+ {
+  "sehirId": 566,
+  "sehirAdi": "SAMSUN",
+  "ilceId": 9816,
+  "ilceAdi": "KAVAK"
+ },
+ {
+  "sehirId": 566,
+  "sehirAdi": "SAMSUN",
+  "ilceId": 9817,
+  "ilceAdi": "LADİK"
+ },
+ {
+  "sehirId": 566,
+  "sehirAdi": "SAMSUN",
+  "ilceId": 9818,
+  "ilceAdi": "SALIPAZARI"
+ },
+ {
+  "sehirId": 566,
+  "sehirAdi": "SAMSUN",
+  "ilceId": 9819,
+  "ilceAdi": "SAMSUN"
+ },
+ {
+  "sehirId": 566,
+  "sehirAdi": "SAMSUN",
+  "ilceId": 9820,
+  "ilceAdi": "TEKKEKÖY"
+ },
+ {
+  "sehirId": 566,
+  "sehirAdi": "SAMSUN",
+  "ilceId": 9821,
+  "ilceAdi": "TERME"
+ },
+ {
+  "sehirId": 566,
+  "sehirAdi": "SAMSUN",
+  "ilceId": 9822,
+  "ilceAdi": "VEZİRKÖPRÜ"
+ },
+ {
+  "sehirId": 566,
+  "sehirAdi": "SAMSUN",
+  "ilceId": 9823,
+  "ilceAdi": "YAKAKENT"
+ },
+ {
+  "sehirId": 567,
+  "sehirAdi": "ŞANLIURFA",
+  "ilceId": 9824,
+  "ilceAdi": "AKÇAKALE"
+ },
+ {
+  "sehirId": 567,
+  "sehirAdi": "ŞANLIURFA",
+  "ilceId": 9825,
+  "ilceAdi": "BİRECİK"
+ },
+ {
+  "sehirId": 567,
+  "sehirAdi": "ŞANLIURFA",
+  "ilceId": 9826,
+  "ilceAdi": "BOZOVA"
+ },
+ {
+  "sehirId": 567,
+  "sehirAdi": "ŞANLIURFA",
+  "ilceId": 9827,
+  "ilceAdi": "CEYLANPINAR"
+ },
+ {
+  "sehirId": 567,
+  "sehirAdi": "ŞANLIURFA",
+  "ilceId": 9828,
+  "ilceAdi": "HALFETİ"
+ },
+ {
+  "sehirId": 567,
+  "sehirAdi": "ŞANLIURFA",
+  "ilceId": 9829,
+  "ilceAdi": "HARRAN"
+ },
+ {
+  "sehirId": 567,
+  "sehirAdi": "ŞANLIURFA",
+  "ilceId": 9830,
+  "ilceAdi": "HİLVAN"
+ },
+ {
+  "sehirId": 567,
+  "sehirAdi": "ŞANLIURFA",
+  "ilceId": 9831,
+  "ilceAdi": "ŞANLIURFA"
+ },
+ {
+  "sehirId": 567,
+  "sehirAdi": "ŞANLIURFA",
+  "ilceId": 9832,
+  "ilceAdi": "SİVEREK"
+ },
+ {
+  "sehirId": 567,
+  "sehirAdi": "ŞANLIURFA",
+  "ilceId": 9833,
+  "ilceAdi": "SURUÇ"
+ },
+ {
+  "sehirId": 567,
+  "sehirAdi": "ŞANLIURFA",
+  "ilceId": 9834,
+  "ilceAdi": "VİRANŞEHİR"
+ },
+ {
+  "sehirId": 568,
+  "sehirAdi": "SİİRT",
+  "ilceId": 9835,
+  "ilceAdi": "BAYKAN"
+ },
+ {
+  "sehirId": 568,
+  "sehirAdi": "SİİRT",
+  "ilceId": 9836,
+  "ilceAdi": "ERUH"
+ },
+ {
+  "sehirId": 568,
+  "sehirAdi": "SİİRT",
+  "ilceId": 9837,
+  "ilceAdi": "KURTALAN"
+ },
+ {
+  "sehirId": 568,
+  "sehirAdi": "SİİRT",
+  "ilceId": 9838,
+  "ilceAdi": "PERVARİ"
+ },
+ {
+  "sehirId": 568,
+  "sehirAdi": "SİİRT",
+  "ilceId": 9839,
+  "ilceAdi": "SİİRT"
+ },
+ {
+  "sehirId": 568,
+  "sehirAdi": "SİİRT",
+  "ilceId": 17888,
+  "ilceAdi": "ŞIRVAN"
+ },
+ {
+  "sehirId": 569,
+  "sehirAdi": "SİNOP",
+  "ilceId": 9840,
+  "ilceAdi": "AYANCIK"
+ },
+ {
+  "sehirId": 569,
+  "sehirAdi": "SİNOP",
+  "ilceId": 9841,
+  "ilceAdi": "BOYABAT"
+ },
+ {
+  "sehirId": 569,
+  "sehirAdi": "SİNOP",
+  "ilceId": 9842,
+  "ilceAdi": "DİKMEN"
+ },
+ {
+  "sehirId": 569,
+  "sehirAdi": "SİNOP",
+  "ilceId": 9843,
+  "ilceAdi": "DURAĞAN"
+ },
+ {
+  "sehirId": 569,
+  "sehirAdi": "SİNOP",
+  "ilceId": 9844,
+  "ilceAdi": "ERFELEK"
+ },
+ {
+  "sehirId": 569,
+  "sehirAdi": "SİNOP",
+  "ilceId": 9845,
+  "ilceAdi": "GERZE"
+ },
+ {
+  "sehirId": 569,
+  "sehirAdi": "SİNOP",
+  "ilceId": 9846,
+  "ilceAdi": "SARAYDÜZÜ"
+ },
+ {
+  "sehirId": 569,
+  "sehirAdi": "SİNOP",
+  "ilceId": 9847,
+  "ilceAdi": "SİNOP"
+ },
+ {
+  "sehirId": 569,
+  "sehirAdi": "SİNOP",
+  "ilceId": 9848,
+  "ilceAdi": "TÜRKELİ"
+ },
+ {
+  "sehirId": 570,
+  "sehirAdi": "ŞIRNAK",
+  "ilceId": 9849,
+  "ilceAdi": "BEYTÜŞŞEBAP"
+ },
+ {
+  "sehirId": 570,
+  "sehirAdi": "ŞIRNAK",
+  "ilceId": 9850,
+  "ilceAdi": "CİZRE"
+ },
+ {
+  "sehirId": 570,
+  "sehirAdi": "ŞIRNAK",
+  "ilceId": 9851,
+  "ilceAdi": "GÜÇLÜKONAK"
+ },
+ {
+  "sehirId": 570,
+  "sehirAdi": "ŞIRNAK",
+  "ilceId": 9852,
+  "ilceAdi": "İDİL"
+ },
+ {
+  "sehirId": 570,
+  "sehirAdi": "ŞIRNAK",
+  "ilceId": 9853,
+  "ilceAdi": "SİLOPİ"
+ },
+ {
+  "sehirId": 570,
+  "sehirAdi": "ŞIRNAK",
+  "ilceId": 9854,
+  "ilceAdi": "ŞIRNAK"
+ },
+ {
+  "sehirId": 570,
+  "sehirAdi": "ŞIRNAK",
+  "ilceId": 9855,
+  "ilceAdi": "ULUDERE"
+ },
+ {
+  "sehirId": 571,
+  "sehirAdi": "SİVAS",
+  "ilceId": 9856,
+  "ilceAdi": "AKINCILAR"
+ },
+ {
+  "sehirId": 571,
+  "sehirAdi": "SİVAS",
+  "ilceId": 9857,
+  "ilceAdi": "ALTINYAYLA(S)"
+ },
+ {
+  "sehirId": 571,
+  "sehirAdi": "SİVAS",
+  "ilceId": 9858,
+  "ilceAdi": "DİVRİĞİ"
+ },
+ {
+  "sehirId": 571,
+  "sehirAdi": "SİVAS",
+  "ilceId": 9859,
+  "ilceAdi": "DOĞANŞAR"
+ },
+ {
+  "sehirId": 571,
+  "sehirAdi": "SİVAS",
+  "ilceId": 9860,
+  "ilceAdi": "GEMEREK"
+ },
+ {
+  "sehirId": 571,
+  "sehirAdi": "SİVAS",
+  "ilceId": 9861,
+  "ilceAdi": "GÖLOVA"
+ },
+ {
+  "sehirId": 571,
+  "sehirAdi": "SİVAS",
+  "ilceId": 9862,
+  "ilceAdi": "GÜRÜN"
+ },
+ {
+  "sehirId": 571,
+  "sehirAdi": "SİVAS",
+  "ilceId": 9863,
+  "ilceAdi": "HAFİK"
+ },
+ {
+  "sehirId": 571,
+  "sehirAdi": "SİVAS",
+  "ilceId": 9864,
+  "ilceAdi": "İMRANLI"
+ },
+ {
+  "sehirId": 571,
+  "sehirAdi": "SİVAS",
+  "ilceId": 9865,
+  "ilceAdi": "KANGAL"
+ },
+ {
+  "sehirId": 571,
+  "sehirAdi": "SİVAS",
+  "ilceId": 9866,
+  "ilceAdi": "KOYULHİSAR"
+ },
+ {
+  "sehirId": 571,
+  "sehirAdi": "SİVAS",
+  "ilceId": 9867,
+  "ilceAdi": "ŞARKIŞLA"
+ },
+ {
+  "sehirId": 571,
+  "sehirAdi": "SİVAS",
+  "ilceId": 9868,
+  "ilceAdi": "SİVAS"
+ },
+ {
+  "sehirId": 571,
+  "sehirAdi": "SİVAS",
+  "ilceId": 9869,
+  "ilceAdi": "SUŞEHRİ"
+ },
+ {
+  "sehirId": 571,
+  "sehirAdi": "SİVAS",
+  "ilceId": 17920,
+  "ilceAdi": "ULAŞ"
+ },
+ {
+  "sehirId": 571,
+  "sehirAdi": "SİVAS",
+  "ilceId": 9870,
+  "ilceAdi": "YILDIZELİ"
+ },
+ {
+  "sehirId": 571,
+  "sehirAdi": "SİVAS",
+  "ilceId": 9871,
+  "ilceAdi": "ZARA"
+ },
+ {
+  "sehirId": 572,
+  "sehirAdi": "TEKİRDAĞ",
+  "ilceId": 9872,
+  "ilceAdi": "ÇERKEZKÖY"
+ },
+ {
+  "sehirId": 572,
+  "sehirAdi": "TEKİRDAĞ",
+  "ilceId": 9873,
+  "ilceAdi": "ÇORLU"
+ },
+ {
+  "sehirId": 572,
+  "sehirAdi": "TEKİRDAĞ",
+  "ilceId": 17904,
+  "ilceAdi": "ERGENE"
+ },
+ {
+  "sehirId": 572,
+  "sehirAdi": "TEKİRDAĞ",
+  "ilceId": 9874,
+  "ilceAdi": "HAYRABOLU"
+ },
+ {
+  "sehirId": 572,
+  "sehirAdi": "TEKİRDAĞ",
+  "ilceId": 17905,
+  "ilceAdi": "KAPAKLI"
+ },
+ {
+  "sehirId": 572,
+  "sehirAdi": "TEKİRDAĞ",
+  "ilceId": 9875,
+  "ilceAdi": "M.EREĞLİSİ"
+ },
+ {
+  "sehirId": 572,
+  "sehirAdi": "TEKİRDAĞ",
+  "ilceId": 9876,
+  "ilceAdi": "MALKARA"
+ },
+ {
+  "sehirId": 572,
+  "sehirAdi": "TEKİRDAĞ",
+  "ilceId": 9877,
+  "ilceAdi": "SARAY"
+ },
+ {
+  "sehirId": 572,
+  "sehirAdi": "TEKİRDAĞ",
+  "ilceId": 9878,
+  "ilceAdi": "ŞARKÖY"
+ },
+ {
+  "sehirId": 572,
+  "sehirAdi": "TEKİRDAĞ",
+  "ilceId": 9879,
+  "ilceAdi": "TEKİRDAĞ"
+ },
+ {
+  "sehirId": 573,
+  "sehirAdi": "TOKAT",
+  "ilceId": 9880,
+  "ilceAdi": "ALMUS"
+ },
+ {
+  "sehirId": 573,
+  "sehirAdi": "TOKAT",
+  "ilceId": 9881,
+  "ilceAdi": "ARTOVA"
+ },
+ {
+  "sehirId": 573,
+  "sehirAdi": "TOKAT",
+  "ilceId": 9882,
+  "ilceAdi": "BAŞÇİFTLİK"
+ },
+ {
+  "sehirId": 573,
+  "sehirAdi": "TOKAT",
+  "ilceId": 17910,
+  "ilceAdi": "ERBAA"
+ },
+ {
+  "sehirId": 573,
+  "sehirAdi": "TOKAT",
+  "ilceId": 9883,
+  "ilceAdi": "NİKSAR"
+ },
+ {
+  "sehirId": 573,
+  "sehirAdi": "TOKAT",
+  "ilceId": 9884,
+  "ilceAdi": "PAZAR (T)"
+ },
+ {
+  "sehirId": 573,
+  "sehirAdi": "TOKAT",
+  "ilceId": 9885,
+  "ilceAdi": "REŞADİYE"
+ },
+ {
+  "sehirId": 573,
+  "sehirAdi": "TOKAT",
+  "ilceId": 9886,
+  "ilceAdi": "SULUSARAY"
+ },
+ {
+  "sehirId": 573,
+  "sehirAdi": "TOKAT",
+  "ilceId": 9887,
+  "ilceAdi": "TOKAT"
+ },
+ {
+  "sehirId": 573,
+  "sehirAdi": "TOKAT",
+  "ilceId": 9888,
+  "ilceAdi": "TURHAL"
+ },
+ {
+  "sehirId": 573,
+  "sehirAdi": "TOKAT",
+  "ilceId": 9889,
+  "ilceAdi": "YEŞİLYURT"
+ },
+ {
+  "sehirId": 573,
+  "sehirAdi": "TOKAT",
+  "ilceId": 9890,
+  "ilceAdi": "ZİLE"
+ },
+ {
+  "sehirId": 574,
+  "sehirAdi": "TRABZON",
+  "ilceId": 9891,
+  "ilceAdi": "AKÇAABAT"
+ },
+ {
+  "sehirId": 574,
+  "sehirAdi": "TRABZON",
+  "ilceId": 9892,
+  "ilceAdi": "ARAKLI"
+ },
+ {
+  "sehirId": 574,
+  "sehirAdi": "TRABZON",
+  "ilceId": 9893,
+  "ilceAdi": "ARSİN"
+ },
+ {
+  "sehirId": 574,
+  "sehirAdi": "TRABZON",
+  "ilceId": 9894,
+  "ilceAdi": "BEŞİKDÜZÜ"
+ },
+ {
+  "sehirId": 574,
+  "sehirAdi": "TRABZON",
+  "ilceId": 9895,
+  "ilceAdi": "ÇARŞIBAŞI"
+ },
+ {
+  "sehirId": 574,
+  "sehirAdi": "TRABZON",
+  "ilceId": 9896,
+  "ilceAdi": "ÇAYKARA"
+ },
+ {
+  "sehirId": 574,
+  "sehirAdi": "TRABZON",
+  "ilceId": 9897,
+  "ilceAdi": "DERNEKPAZARI"
+ },
+ {
+  "sehirId": 574,
+  "sehirAdi": "TRABZON",
+  "ilceId": 9898,
+  "ilceAdi": "DÜZKÖY"
+ },
+ {
+  "sehirId": 574,
+  "sehirAdi": "TRABZON",
+  "ilceId": 9899,
+  "ilceAdi": "HAYRAT"
+ },
+ {
+  "sehirId": 574,
+  "sehirAdi": "TRABZON",
+  "ilceId": 9900,
+  "ilceAdi": "KÖPRÜBAŞI (T)"
+ },
+ {
+  "sehirId": 574,
+  "sehirAdi": "TRABZON",
+  "ilceId": 9901,
+  "ilceAdi": "OF"
+ },
+ {
+  "sehirId": 574,
+  "sehirAdi": "TRABZON",
+  "ilceId": 9902,
+  "ilceAdi": "ŞALPAZARI"
+ },
+ {
+  "sehirId": 574,
+  "sehirAdi": "TRABZON",
+  "ilceId": 9903,
+  "ilceAdi": "SÜRMENE"
+ },
+ {
+  "sehirId": 574,
+  "sehirAdi": "TRABZON",
+  "ilceId": 9904,
+  "ilceAdi": "TONYA"
+ },
+ {
+  "sehirId": 574,
+  "sehirAdi": "TRABZON",
+  "ilceId": 9905,
+  "ilceAdi": "TRABZON"
+ },
+ {
+  "sehirId": 574,
+  "sehirAdi": "TRABZON",
+  "ilceId": 9906,
+  "ilceAdi": "VAKFIKEBİR"
+ },
+ {
+  "sehirId": 574,
+  "sehirAdi": "TRABZON",
+  "ilceId": 9907,
+  "ilceAdi": "YOMRA"
+ },
+ {
+  "sehirId": 575,
+  "sehirAdi": "TUNCELİ",
+  "ilceId": 9908,
+  "ilceAdi": "ÇEMİŞGEZEK"
+ },
+ {
+  "sehirId": 575,
+  "sehirAdi": "TUNCELİ",
+  "ilceId": 9909,
+  "ilceAdi": "HOZAT"
+ },
+ {
+  "sehirId": 575,
+  "sehirAdi": "TUNCELİ",
+  "ilceId": 9910,
+  "ilceAdi": "NAZİMİYE"
+ },
+ {
+  "sehirId": 575,
+  "sehirAdi": "TUNCELİ",
+  "ilceId": 9911,
+  "ilceAdi": "OVACIK"
+ },
+ {
+  "sehirId": 575,
+  "sehirAdi": "TUNCELİ",
+  "ilceId": 9912,
+  "ilceAdi": "PERTEK"
+ },
+ {
+  "sehirId": 575,
+  "sehirAdi": "TUNCELİ",
+  "ilceId": 9913,
+  "ilceAdi": "PÜLÜMÜR"
+ },
+ {
+  "sehirId": 575,
+  "sehirAdi": "TUNCELİ",
+  "ilceId": 9914,
+  "ilceAdi": "TUNCELİ"
+ },
+ {
+  "sehirId": 576,
+  "sehirAdi": "UŞAK",
+  "ilceId": 9915,
+  "ilceAdi": "BANAZ"
+ },
+ {
+  "sehirId": 576,
+  "sehirAdi": "UŞAK",
+  "ilceId": 9916,
+  "ilceAdi": "ESME"
+ },
+ {
+  "sehirId": 576,
+  "sehirAdi": "UŞAK",
+  "ilceId": 9917,
+  "ilceAdi": "KARAHALLI"
+ },
+ {
+  "sehirId": 576,
+  "sehirAdi": "UŞAK",
+  "ilceId": 9918,
+  "ilceAdi": "SİVASLI"
+ },
+ {
+  "sehirId": 576,
+  "sehirAdi": "UŞAK",
+  "ilceId": 17909,
+  "ilceAdi": "ULUBEY"
+ },
+ {
+  "sehirId": 576,
+  "sehirAdi": "UŞAK",
+  "ilceId": 9919,
+  "ilceAdi": "UŞAK"
+ },
+ {
+  "sehirId": 577,
+  "sehirAdi": "VAN",
+  "ilceId": 9920,
+  "ilceAdi": "BAHÇESARAY"
+ },
+ {
+  "sehirId": 577,
+  "sehirAdi": "VAN",
+  "ilceId": 9921,
+  "ilceAdi": "BAŞKALE"
+ },
+ {
+  "sehirId": 577,
+  "sehirAdi": "VAN",
+  "ilceId": 9922,
+  "ilceAdi": "ÇALDIRAN"
+ },
+ {
+  "sehirId": 577,
+  "sehirAdi": "VAN",
+  "ilceId": 9923,
+  "ilceAdi": "ÇATAK"
+ },
+ {
+  "sehirId": 577,
+  "sehirAdi": "VAN",
+  "ilceId": 9924,
+  "ilceAdi": "EDREMİT (V)"
+ },
+ {
+  "sehirId": 577,
+  "sehirAdi": "VAN",
+  "ilceId": 9925,
+  "ilceAdi": "ERCİŞ"
+ },
+ {
+  "sehirId": 577,
+  "sehirAdi": "VAN",
+  "ilceId": 9926,
+  "ilceAdi": "GEVAŞ"
+ },
+ {
+  "sehirId": 577,
+  "sehirAdi": "VAN",
+  "ilceId": 17912,
+  "ilceAdi": "GÜRPINAR"
+ },
+ {
+  "sehirId": 577,
+  "sehirAdi": "VAN",
+  "ilceId": 9927,
+  "ilceAdi": "MURADİYE"
+ },
+ {
+  "sehirId": 577,
+  "sehirAdi": "VAN",
+  "ilceId": 9928,
+  "ilceAdi": "ÖZALP"
+ },
+ {
+  "sehirId": 577,
+  "sehirAdi": "VAN",
+  "ilceId": 9929,
+  "ilceAdi": "SARAY (V)"
+ },
+ {
+  "sehirId": 577,
+  "sehirAdi": "VAN",
+  "ilceId": 9930,
+  "ilceAdi": "VAN"
+ },
+ {
+  "sehirId": 578,
+  "sehirAdi": "YALOVA",
+  "ilceId": 9931,
+  "ilceAdi": "ALTINOVA"
+ },
+ {
+  "sehirId": 578,
+  "sehirAdi": "YALOVA",
+  "ilceId": 9932,
+  "ilceAdi": "ARMUTLU"
+ },
+ {
+  "sehirId": 578,
+  "sehirAdi": "YALOVA",
+  "ilceId": 9933,
+  "ilceAdi": "ÇINARCIK"
+ },
+ {
+  "sehirId": 578,
+  "sehirAdi": "YALOVA",
+  "ilceId": 9934,
+  "ilceAdi": "TERMAL"
+ },
+ {
+  "sehirId": 578,
+  "sehirAdi": "YALOVA",
+  "ilceId": 9935,
+  "ilceAdi": "YALOVA"
+ },
+ {
+  "sehirId": 579,
+  "sehirAdi": "YOZGAT",
+  "ilceId": 9936,
+  "ilceAdi": "AKDAĞMADENİ"
+ },
+ {
+  "sehirId": 579,
+  "sehirAdi": "YOZGAT",
+  "ilceId": 9937,
+  "ilceAdi": "AYDINCIK (Y)"
+ },
+ {
+  "sehirId": 579,
+  "sehirAdi": "YOZGAT",
+  "ilceId": 9938,
+  "ilceAdi": "BOĞAZLIYAN"
+ },
+ {
+  "sehirId": 579,
+  "sehirAdi": "YOZGAT",
+  "ilceId": 9939,
+  "ilceAdi": "ÇANDIR"
+ },
+ {
+  "sehirId": 579,
+  "sehirAdi": "YOZGAT",
+  "ilceId": 9940,
+  "ilceAdi": "ÇAYIRALAN"
+ },
+ {
+  "sehirId": 579,
+  "sehirAdi": "YOZGAT",
+  "ilceId": 9941,
+  "ilceAdi": "ÇEKEREK"
+ },
+ {
+  "sehirId": 579,
+  "sehirAdi": "YOZGAT",
+  "ilceId": 9942,
+  "ilceAdi": "KADIŞEHRİ"
+ },
+ {
+  "sehirId": 579,
+  "sehirAdi": "YOZGAT",
+  "ilceId": 9943,
+  "ilceAdi": "SARAYKENT"
+ },
+ {
+  "sehirId": 579,
+  "sehirAdi": "YOZGAT",
+  "ilceId": 9944,
+  "ilceAdi": "SARIKAYA"
+ },
+ {
+  "sehirId": 579,
+  "sehirAdi": "YOZGAT",
+  "ilceId": 17879,
+  "ilceAdi": "ŞEFAATLİ"
+ },
+ {
+  "sehirId": 579,
+  "sehirAdi": "YOZGAT",
+  "ilceId": 9946,
+  "ilceAdi": "SORGUN"
+ },
+ {
+  "sehirId": 579,
+  "sehirAdi": "YOZGAT",
+  "ilceId": 9947,
+  "ilceAdi": "YENİFAKILI"
+ },
+ {
+  "sehirId": 579,
+  "sehirAdi": "YOZGAT",
+  "ilceId": 9948,
+  "ilceAdi": "YERKÖY"
+ },
+ {
+  "sehirId": 579,
+  "sehirAdi": "YOZGAT",
+  "ilceId": 9949,
+  "ilceAdi": "YOZGAT"
+ },
+ {
+  "sehirId": 580,
+  "sehirAdi": "ZONGULDAK",
+  "ilceId": 9950,
+  "ilceAdi": "ALAPLI"
+ },
+ {
+  "sehirId": 580,
+  "sehirAdi": "ZONGULDAK",
+  "ilceId": 9951,
+  "ilceAdi": "ÇAYCUMA"
+ },
+ {
+  "sehirId": 580,
+  "sehirAdi": "ZONGULDAK",
+  "ilceId": 9952,
+  "ilceAdi": "DEVREK"
+ },
+ {
+  "sehirId": 580,
+  "sehirAdi": "ZONGULDAK",
+  "ilceId": 9953,
+  "ilceAdi": "GÖKÇEBEY"
+ },
+ {
+  "sehirId": 580,
+  "sehirAdi": "ZONGULDAK",
+  "ilceId": 9954,
+  "ilceAdi": "KARADENİZ EREĞLİ"
+ },
+ {
+  "sehirId": 580,
+  "sehirAdi": "ZONGULDAK",
+  "ilceId": 9955,
+  "ilceAdi": "ZONGULDAK"
+ }
+]
